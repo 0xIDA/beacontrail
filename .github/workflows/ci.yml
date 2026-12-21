@@ -1,0 +1,89 @@
+name: Build and release
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  build:
+    name: Test and build / ${{ matrix.platform }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-24.04
+            platform: linux-x86_64
+          - os: windows-2025
+            platform: windows-x86_64
+          - os: macos-15
+            platform: macos-arm64
+          - os: macos-15-intel
+            platform: macos-x86_64
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up stable Rust
+        run: |
+          rustup toolchain install stable --profile minimal --no-self-update
+          rustup default stable
+      - name: Check formatting and lints
+        if: runner.os == 'Linux'
+        run: |
+          rustup component add rustfmt clippy
+          cargo fmt --check
+          cargo clippy --locked --all-targets -- -D warnings
+      - run: cargo test --release --locked
+      - run: cargo build --release --locked
+      - name: Check demo and tag
+        shell: bash
+        run: |
+          target/release/beacontrail --demo --ml --summary
+          if [[ "$GITHUB_REF" == refs/tags/* ]]; then
+            version=$(cargo pkgid | sed 's/.*[#@]//')
+            test "$GITHUB_REF_NAME" = "v$version"
+          fi
+      - name: Package Linux and macOS
+        if: runner.os != 'Windows'
+        run: tar -czf beacontrail-${{ matrix.platform }}.tar.gz -C target/release beacontrail
+      - name: Package Windows
+        if: runner.os == 'Windows'
+        run: Compress-Archive -LiteralPath target/release/beacontrail.exe -DestinationPath beacontrail-${{ matrix.platform }}.zip
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: beacontrail-${{ matrix.platform }}
+          path: beacontrail-${{ matrix.platform }}.*
+          if-no-files-found: error
+
+  release:
+    name: Publish release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: beacontrail-*
+          merge-multiple: true
+          path: dist
+      - name: Publish archives and checksums
+        working-directory: dist
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha256sum beacontrail-* > SHA256SUMS
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag \
+            --title "BeaconTrail $GITHUB_REF_NAME" \
+            --notes 'Download the archive for your system, extract it and run `./beacontrail --demo --ml` or `.\beacontrail.exe --demo --ml` on Windows. The baseline is built in. Use macos-arm64 for Apple silicon and macos-x86_64 for Intel. These binaries are unsigned. SHA256SUMS covers all four archives.' \
+            beacontrail-* SHA256SUMS
