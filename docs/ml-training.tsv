@@ -1,0 +1,7 @@
+capture	sha256	bytes	source
+dns4.pcap	7fbefbe1a18867bc683f59890cbc0124e5f6166e5aa13035fcf1ccf2f06f7ae4	772961	https://mcfp.felk.cvut.cz/publicDatasets/CTU-Normal-4-only-DNS/2015-03-24_capture1-only-dns.pcap
+normal20.pcap	c78a00728f115ab8fc495fd395894c43fd90cb61054eb9ef4f2d024658d5ffc5	282415864	https://mcfp.felk.cvut.cz/publicDatasets/CTU-Normal-20/2017-04-30_win-normal.pcap
+normal26.pcap	b66103fd89c8f0fc53b76e718f53320f3af27edd302c58695fc1870ede3663c5	118444523	https://mcfp.felk.cvut.cz/publicDatasets/CTU-Normal-26/2017-04-28_normal.pcap
+iot-normal5-prefix.pcap	f7867a836e416d6914aa56ddf6d75abe05453c7aa03851d108678e4c2688cca7	381382500	https://mcfp.felk.cvut.cz/publicDatasets/IoT-23-Dataset/IndividualScenarios/CTU-Honeypot-Capture-5-1/2018-09-21-capture.pcap
+normal28.pcap	a2f3e60fa0eb2a924a3795644ac09a0f1ea48c45c30ebcc663af9641580b9a5c	143630116	https://mcfp.felk.cvut.cz/publicDatasets/CTU-Normal-28/2017-05-01_normal.pcap
+normal18.pcap	e09df1ac62d9753ed2360373915427432292192dc06e20572e45716a2932c8ce	16753738	https://mcfp.felk.cvut.cz/publicDatasets/CTU-Normal-18/2017-09-05_capture-win4.pcap

@@ -1,0 +1,573 @@
+git_blob	filename	frames	host_windows	tcp_windows	udp_windows	outliers	ml_shown	rules	rule_possible_c2	ml_possible_c2	ml_titles
+e861ce424d107712cddd90036d015f3e8076c5d3	2016-12-13-domaincop247.com-malspam-traffic.pcap	2026	3	2	0	1	1	5	0	0	Unusual connection activity
+5b448ceeb8cfce9fb2405bcbbaf9dcec54773a52	2016-12-15-ccnotice.net-malspam-traffic.pcap	1517	3	2	0	1	1	4	0	0	Unusual connection activity
+e6d5dc2ed9ac9ed2c1b9ceab06e1d9972d60a6e5	2016-12-16-Locky-malspam-traffic-example.pcap	353	4	4	0	3	3	2	1	0	Unusual data transfer | Unusual traffic profile | Unusual connection activity
+3e17979749d00c6e8e36d65252e34f7bea5178a9	2016-12-20-Locky-malspam-traffic-example.pcap	333	3	4	0	1	1	2	0	0	Unusual data transfer
+4a96056c73e849783670d7a89644c3ea7b34a87d	2016-12-22-Cerber-from-malspam-traffic.pcap	1664	3	2	0	1	1	5	0	0	Unusual connection activity
+fc183a528dd22eaeda4ca553a44dc489849335fe	2016-12-26-pseudoDarkleech-Rig-V-sends-Cerber-ransomware.pcap	1522	3	5	0	1	1	3	0	0	Unusual connection activity
+9cf34751cb0610c944a6bfebd01d3d49528dab36	2016-12-28-1st-run-Sundown-EK-sends-Chthonic.pcap	1624	4	15	0	1	1	2	0	0	Unusual connection activity
+12e643cfbf826ac25d94f8a5dd4385ed68bbedcb	2016-12-30-EITest-Rig-E-sends-Chthonicp-banking-Trojan.pcap	1095	5	14	0	1	1	3	0	0	Unusual connection activity
+5e09f9b39e88f84ff70c7be4f10b9162a1412971	2016-12-30-Sundown-EK-1st-run-sends-Terdot.A-Zloader.pcap	459	3	3	0	1	1	3	1	0	Unusual connection activity
+03d8a35484afb189ceec16ae427c4757479bea5c	2016-12-30-psuedoDarkleech-Rig-V-sends-Cerber-ransomware.pcap	2123	3	7	0	1	1	4	0	0	Unusual connection activity
+72d20cb2fcb6ac881a6a8c687198e65faaa9b92b	2017-01-30-UPS-malspam-traffic-part-1-retreiving-Word-doc.pcap	224	1	1	0	0	0	1	0	0	
+7f1a713888e6c6b2d94c09e0c4b776a52b9c6985	2017-01-30-UPS-malspam-traffic-part-2-post-infection-activity.pcap	12297	19	15	1	22	5	6	4	1	Possible C2 check-ins | Unusual connection activity | Unusual data transfer | Unusual connection activity | Unusual traffic profile
+8216799967ec20601a04695c463a2bbff66973b2	2017-01-31-hancitor-pony-malspam-traffic.pcap	14611	9	7	1	7	3	7	3	0	Unusual connection activity | Unusual data transfer | Unusual traffic profile
+70adaebf208f80ff1942c8280f519f6d47eb06b5	2017-02-01-EITest-Rig-EK-sends-CryptoShield-ransomware.pcap	355	3	5	0	1	1	2	0	0	Unusual connection activity
+a6f5a579fd632f0e2d3fc18a57bd8c7d688ea28b	2017-02-01-Hancitor-Pony-malspam-traffic.pcap	27939	34	199	2	198	25	6	2	0	Unusual UDP timing | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Possible scan activity | Unusual connection activity | Unusual traffic burst | Unusual data transfer | Unusual traffic profile
+345a0b9ca29ee1216f404668496e2052e0a6656c	2017-02-02-Cerber-from-adibas.top.pcap	303	1	1	0	0	0	1	0	0	
+3dc25d6ba9eecb6772666586d635622e7a531ec5	2017-02-02-Cerber-from-guntergoner.top-1-od-2.pcap	281	1	1	0	0	0	1	0	0	
+06e57f6e39d336d556ee08f443048a292c5a1180	2017-02-02-Cerber-from-guntergoner.top-2-od-2.pcap	338	1	1	0	0	0	1	0	0	
+194101dc649f653ba17372ca58f8ec9639e7022f	2017-02-02-Cerber-from-ibm-technoligi.top.pcap	2452	3	1	0	2	1	3	0	0	Unusual connection activity
+2cc00c6786b1c9f0ab9cdfe458058ebaa5d185e4	2017-02-02-Cerber-from-polkiuj.top.pcap	201	1	1	0	0	0	1	0	0	
+dc0b02e5b76b0caf106e1632f1184f19811abb40	2017-02-02-Cerber-from-suzemodels.top.pcap	228	1	1	0	0	0	1	0	0	
+23c285c508fd90fb892d94eb0af9114e7959b170	2017-02-02-Cerber-from-www.astrovoerta.top.pcap	339	1	1	0	0	0	1	0	0	
+80aa0b59ba53db891fa84f126b3702415c32c0c9	2017-02-02-Cerber-from-zofelaseo.top.pcap	2430	2	1	0	1	1	3	0	0	Unusual connection activity
+6ca66680a4562deef2d14c2b12d292c3be3a36f8	2017-02-02-EITest-Rig-EK-sends-CryptoShield-ransomware.pcap	290	3	4	0	1	1	1	0	0	Unusual connection activity
+5e85b1117ce6a11fdc2ca338cb56948984d6c1b0	2017-02-03-EITest-fake-Chrome-popup-leads-to-Spora-ransomware.pcap	426	4	5	0	1	1	2	0	0	Unusual traffic profile
+8905d85c8d5db88404d11a8773e801330468af0e	2017-02-04-EITest-fake-Chrome-popup-leads-to-Spora-ransomware.pcap	361	5	6	0	1	1	1	0	0	Unusual traffic profile
+6a56cd7ee101c52f78e9016e185b669787d4f452	2017-02-06-Afraidgate-Rig-EK.pcap	541	4	7	0	1	1	3	1	0	Unusual data transfer
+7b69ed095116719c11020fe4b4449b36e8c01b2c	2017-02-06-EITest-Rig-EK-sends-CryptoShield-ransomware.pcap	276	3	4	0	1	1	1	0	0	Unusual connection activity
+86ff4cac7d83423f09a9a8dc2091c1eadd099953	2017-02-06-Hancitor-Pony-malspam-traffic.pcap	12960	15	14	1	7	2	4	2	0	Unusual data transfer | Unusual traffic profile
+bae82946e3c2ef6b69f77baf13681e4bd6b458b2	2017-02-06-pseudoDarkleech-Rig-EK-sends-Cerber-ransomware.pcap	1904	3	5	0	1	1	3	0	0	Unusual connection activity
+c1b42bc6b3cd5b1ae91e03e3efed8ccfaa514acd	2017-02-07-Cerber-from-doorasope.top.pcap	319	1	1	0	0	0	1	0	0	
+9ac8285de79887c4c7e7ef01dee6e95604e441cb	2017-02-07-Cerber-from-fapoergol.top.pcap	251	1	1	0	0	0	1	0	0	
+917f52f1cd2475ce1e244a4178deaa772aea07a8	2017-02-07-Cerber-from-unitystydiying.top-1-of-2.pcap	311	1	1	0	0	0	1	0	0	
+cfaa38f7ed948b76abbca9e8e5f00d7c2d363f4a	2017-02-07-Cerber-from-unitystydiying.top-2-of-2.pcap	312	1	1	0	0	0	1	0	0	
+c01867abdfc5788f2c3dc81b5bfa6acd5ec126f5	2017-02-07-Cerber-from-unityvolverline.top-1-of-3.pcap	322	1	1	0	0	0	1	0	0	
+f2de7310f1b55f48b9a1136028f06170a99ab99f	2017-02-07-Cerber-from-unityvolverline.top-2-of-3.pcap	239	1	1	0	0	0	1	0	0	
+f7b370ba399e3d728f2caba9a4a66bed08897df3	2017-02-07-Hancitor-Pony-malspam-traffic.pcap	13130	11	9	1	8	3	6	4	1	Possible C2 check-ins | Unusual traffic profile | Unusual data transfer
+32cdbcce4bb6a8d0b0554b5a26eec57c1353c8a0	2017-02-08-Cerber-from-rapidytrust.top.pcap	414	1	1	0	0	0	1	0	0	
+7909e4d71fa4ac9f017e03a3bb53df7b8041453a	2017-02-08-Cerber-from-unityvolverline.top-3-of-3.pcap	2437	3	2	0	1	1	3	0	0	Unusual connection activity
+176344d4f2bbb5f5047e06a4f42229a80184dc37	2017-02-08-EITest-Rig-EK-sends-CryptoShield-ransomware-1st-run.pcap	342	3	5	0	1	1	1	0	0	Unusual connection activity
+1d9a26a9f1442cdb0ea04b1e29112bc326a56003	2017-02-08-EITest-Rig-EK-sends-CryptoShield-ransomware-2nd-run.pcap	318	3	5	0	1	1	1	0	0	Unusual connection activity
+f008c431f1d8d8516a533f6f605b78d2e2e29131	2017-02-09-Hancitor-Pony-malspam-traffic.pcap	505	5	5	1	1	1	2	1	0	Unusual data transfer
+a6781a024ee9731e962237fc6884476952c9bc66	2017-02-13-Hancitor-malspam-traffic.pcap	13949	26	20	2	23	5	9	3	1	Possible C2 check-ins | Unusual connection activity | Unusual data transfer | Unusual traffic profile | Unusual traffic profile
+ce30b99e5d68ca6d573e3a25a2a581fd0cee8e69	2017-02-14-EITest-HoeflerText-Chrome-popup-traffic-1st-run.pcap	87	1	1	0	0	0	1	0	0	
+ecf5d9911a6ee94c01a110b5999152bc6363ad28	2017-02-14-EITest-HoeflerText-Chrome-popup-traffic-2nd-run.pcap	295	4	4	0	1	1	1	0	0	Unusual data transfer
+6f0ed02483e4dd1cef3190e58495c6252a009fb3	2017-02-14-EITest-HoeflerText-Chrome-popup-traffic-3rd-run.pcap	100	1	1	0	0	0	1	0	0	
+642e425afd5d86dbe4918f28c6e2e12f29ce1296	2017-02-14-EITest-HoeflerText-Chrome-popup-traffic-4th-run.pcap	114	1	1	0	0	0	1	0	0	
+7ae87792e08dbbf50268dc112644ebc095ba6bc8	2017-02-14-EITest-HoeflerText-Chrome-popup-traffic-5th-run.pcap	45	1	1	0	0	0	1	0	0	
+2f6b1878c7eba29f2373c01ccfe1a995ac0665f8	2017-02-14-EITest-Rig-EK-sends-CryptoShield-ransomware-1st-run.pcap	476	3	4	0	1	1	1	0	0	Unusual connection activity
+965b98601ecd8f8fee7033680fb837ee1e4bec2f	2017-02-14-EITest-Rig-EK-sends-CryptoShield-ransomware-2nd-run.pcap	301	3	4	0	1	1	1	0	0	Unusual connection activity
+d76a90adfe5ab4720030157a023f069b8f888e31	2017-02-14-EITest-Rig-EK-sends-CryptoShield-ransomware-3rd-run.pcap	341	3	4	0	1	1	1	0	0	Unusual connection activity
+144e83697a7e97f6ff0f3b82e3edec8db16fb57e	2017-02-15-EITest-HoeflerText-Chrome-popup-traffic-1-of-6.pcap	324	4	5	0	1	1	1	0	0	Unusual connection activity
+13486f10c963115bc8ca4aba2036fa7e0cf06547	2017-02-15-EITest-HoeflerText-Chrome-popup-traffic-2-of-6.pcap	220	4	4	0	0	0	2	0	0	
+97bfafa646496f1c0a046944c73926ec5ebda291	2017-02-15-EITest-HoeflerText-Chrome-popup-traffic-3-of-6.pcap	278	4	4	0	1	1	2	0	0	Unusual connection activity
+252e57fd0942669eac8e682787d6f048416c4fac	2017-02-15-EITest-HoeflerText-Chrome-popup-traffic-4-of-6.pcap	292	4	6	0	1	1	2	0	0	Unusual connection activity
+810544117def6fa9a1ab366df4a1f32b95c3cfaf	2017-02-15-EITest-HoeflerText-Chrome-popup-traffic-5-of-6.pcap	235	4	5	0	1	1	2	0	0	Unusual connection activity
+49cdd551eb058976a46a8288b30ff77c6d3ac53b	2017-02-15-EITest-HoeflerText-Chrome-popup-traffic-6-of-6.pcap	287	4	4	0	1	1	2	0	0	Unusual connection activity
+1c835a31ea6911f7f8b8b08d0a2998554b7c14d9	2017-02-16-Hancitor-malspam-traffic.pcap	9495	7	5	1	5	3	9	2	0	Unusual connection activity | Unusual data transfer | Unusual traffic profile
+cddf0ce11b3b185c337a001a64d236ed33737436	2017-02-17-Brazilian-malspam-traffic.pcap	5899	10	10	1	3	3	1	0	0	Unusual traffic profile | Unusual TLS activity | Unusual traffic profile
+09dfcf3b0ae0dcb53ef8beb98a48d7ceb63710ce	2017-02-20-malspam-traffic.pcap	1217	4	4	0	1	1	3	0	0	Unusual traffic profile
+40da07c1de60114ef937238bbc1a8f917a64ff52	2017-02-21-Hancitor-malspam-traffic.pcap	9340	31	24	6	20	4	9	4	1	Possible C2 check-ins | Unusual data transfer | Unusual traffic profile | Unusual connection activity
+c78d6aa167aad61efbb51265db441ac0f7e0f9b2	2017-02-21-ZeusPandaBanker-malspam-traffic.pcap	1044	3	4	0	1	1	1	0	0	Unusual traffic profile
+c7f2d8579c71093604f84362dda2759e9f3da3a3	2017-02-22-EITest-HoeflerText-Chrome-popup-after-expervision.com.pcap	241	4	5	0	1	1	1	0	0	Unusual data transfer
+31b095e58958a6ffa4639310816c22cfd7b38115	2017-02-22-EITest-HoeflerText-Chrome-popup-after-techydiary.com.pcap	240	5	5	0	2	1	1	0	0	Unusual traffic profile
+73d746d989a64c02eb63b08f1e4645570faefe71	2017-02-22-pseudoDarkleech-Rig-EK-sends-Cerber-ransomware.pcap	1538	3	4	0	1	1	2	0	0	Unusual connection activity
+58760722b914db37038c2aaf4b1ad84e1e188162	2017-02-23-EITest-Rig-EK-sends-Dreambot.pcap	6481	32	61	1	1	1	3	0	0	Unusual traffic profile
+0333976be8f3008165d35200f19ad23fa2390c65	2017-02-23-Hancitor-malspam-traffic.pcap	16048	14	20	1	2	2	7	1	0	Unusual data transfer | Unusual traffic profile
+7a457f5fccef1db10dbd9a56bbeab7da1dd26857	2017-02-26-pseudoDarkleech-Rig-EK-sends-Cerber-ransomware.pcap	2708	3	6	0	1	1	3	0	0	Unusual connection activity
+de75eb2d6e2df49d01c8e72724df26ae7eee7ead	2017-02-27-EITest-Rig-EK.pcap	692	4	6	0	3	2	2	0	0	Unusual TCP retries | Unusual connection activity
+13ca009827825e85ef9f1332356f52ff8a32ef94	2017-02-27-Hancitor-malspam-traffic.pcap	20040	12	18	2	4	4	5	2	0	Unusual connection activity | Unusual connection activity | Unusual data transfer | Unusual traffic profile
+523a8d035e6b77334d6fafa2cbf8f9ec8af240b7	2017-02-28-Cerber-from-dpolecnaz.top-1-of-2.pcap	2419	2	1	0	1	1	3	0	0	Unusual connection activity
+9c26a8d23c37234d5c6128751ef96b1e2d95213c	2017-02-28-Cerber-from-dpolecnaz.top-2-of-2.pcap	2430	2	1	0	1	1	3	0	0	Unusual connection activity
+d687d9fa7add24f4192ef76ff01eb68d2a922e18	2017-02-28-Cerber-from-rawentyrinity.top.pcap	2421	2	1	0	1	1	3	0	0	Unusual connection activity
+5eade1ccb5436503402f0784d5e0c78d7e3daa19	2017-02-28-EITest-Rig-EK-sends-CryptoShield-ransomware.pcap	487	3	5	0	1	1	2	0	0	Unusual connection activity
+9ea9023cddac9d8c85e8d54ffb37ae13fb7d2774	2017-02-28-Hancitor-malspam-traffic.pcap	20191	27	26	2	6	4	7	2	1	Possible C2 check-ins | Unusual data transfer | Unusual traffic profile | Unusual connection activity
+548933cf4ee5a70b603dc09805d88b00357f7518	2017-03-02-Nebula-EK-1st-run.pcap	1043	5	8	1	0	0	2	0	0	
+9b71d29ab1183eb8135fccf746d8c6d6a6f35823	2017-03-02-Nebula-EK-2nd-run.pcap	674	12	7	1	5	3	4	1	0	Unusual connection activity | Unusual data transfer | Unusual traffic profile
+bfc8fb0f5ae1691c4ee19431dee30394353f6cd0	2017-03-02-Nebula-EK-3rd-run.pcap	154	3	4	0	0	0	1	0	0	
+bd5b6fd0981b0ec618ed858293cbe210d358a193	2017-03-02-Nebula-EK-4th-run.pcap	183	3	4	0	0	0	1	0	0	
+14f8ed6de9f68c28deeb3fee83a154bea3dd2885	2017-03-02-Nebula-EK-5th-run.pcap	240	3	6	0	0	0	1	0	0	
+15ae6e7fe47e4b591f62607c45b175d60e757da9	2017-03-03-malspam-traffic.pcap	20392	57	81	2	3	3	7	0	0	Unusual DNS activity | Unusual traffic burst | Unusual upload volume
+76f73045740150f261801902d9e5a1658ca6fe5c	2017-03-04-KaiXin-EK-1st-run.pcap	2234	6	9	0	0	0	4	0	0	
+140f8a9d71377c20d04a6047674b1637a9efa3ac	2017-03-04-KaiXin-EK-2nd-run.pcap	13398	10	15	1	1	1	10	0	0	Unusual connection activity
+08d65480b4cf88ba6c0908911d7423ff595f5cdb	2017-03-06-Hancitor-malspam-traffic.pcap	3278	11	6	1	4	3	4	3	1	Possible C2 check-ins | Unusual data transfer | Unusual service activity
+74b11a322dbacf63e45362537b4fd50358519b18	2017-03-07-EITest-Rig-EK-sends-Dreambot.pcap	6006	28	57	1	1	1	4	0	0	Unusual TLS activity
+b8b1ced2cf2b73dd88b73397657005d60078e9b6	2017-03-07-Sundown-EK.pcap	390	3	4	0	0	0	1	0	0	
+0c2b5c7237f38f67cc9a33481d91c31800cbf34b	2017-03-08-Hancitor-malspam-traffic.pcap	12392	11	18	1	2	2	4	1	0	Unusual data transfer | Unusual traffic profile
+d2d970b166a80fd9f301c528f37a52b23a31a398	2017-03-08-Rig-EK-sends-Zbot.pcap	1232	6	11	1	2	2	5	0	0	Unusual data transfer | Unusual traffic profile
+47746148b8b5bcd769fcb65d98595e93d491226c	2017-03-10-Cerber-from-fordfocuscommunoityesz.top.pcap	1425	4	2	0	2	2	3	0	0	Unusual connection activity | Unusual connection activity
+86c240d98accee8e55f7c4b5ab47527db6b8f52d	2017-03-10-EITest-HoeflerText-Chrome-popup-sends-Spora-ransomware-1st-run.pcap	240	4	4	0	1	1	2	0	0	Unusual traffic profile
+60b291d01b8297bbc61dc21aaa25c72f594f3387	2017-03-10-EITest-HoeflerText-Chrome-popup-sends-Spora-ransomware-2nd-run.pcap	233	4	4	0	1	1	2	0	0	Unusual traffic profile
+32b9cb0c0bfeca53229616d285906931188fefe4	2017-03-10-EITest-HoeflerText-Chrome-popup-sends-Spora-ransomware-3rd-run.pcap	258	4	5	0	1	1	2	0	0	Unusual traffic profile
+49c530c3cbbc73901a57aa436bfaa848701b0508	2017-03-10-EITest-HoeflerText-Chrome-popup-sends-Spora-ransomware-4th-run.pcap	272	4	6	0	1	1	2	0	0	Unusual traffic profile
+476c9bb2d49e5029bdf4e165b7b659f13afbedb9	2017-03-10-income-report-malspam-traffic.pcap	3178	14	13	1	4	3	6	2	0	Unusual IRC activity | Unusual IRC activity | Unusual TCP timing
+32ea73f5ca1b5797da463125cb62b22ffc9bfcdf	2017-03-13-Good-Man-Rig-EK-sends-Godzilla-Loader.pcap	1862	20	41	1	7	5	7	1	1	Possible C2 check-ins | Unusual data transfer | Unusual DNS activity | Unusual traffic profile | Unusual traffic profile
+8c509f37c2974a4a6fd443d5520fc900d1bd9cc0	2017-03-13-Hancitor-malspam-traffic.pcap	23434	32	128	2	102	25	8	3	1	Unusual UDP timing | Possible C2 check-ins | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Possible scan activity | Unusual traffic burst | Unusual data transfer | Unusual traffic profile
+248d94873e4a94e0c2285804919bccb7ae37254c	2017-03-13-Kovter-Locky-malspam-traffic.pcap	3914	18	26	0	10	8	14	5	0	Unusual connection activity | Possible scan activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity
+ac6ec25e8341f21c43f73065717d4d1fc69dc353	2017-03-14-Cerber-from-citointechnologiesalefor.top.pcap	251	1	1	0	0	0	1	0	0	
+3989ddb9828e4569b42c85e84d3e138c0dcc9941	2017-03-14-Cerber-from-fkauueeepla.top-full-infection-traffic.pcap	1338	4	2	1	1	1	3	0	0	Unusual connection activity
+1cd7d92ad1decf73df7f8cd7f5ab00c839ca6a12	2017-03-14-Cerber-from-googlefoad.top.pcap	227	1	1	0	0	0	1	0	0	
+c3160d1689aa08734852131c53ab0e53c07e818b	2017-03-14-Cerber-from-ponmaredimare.top.pcap	296	1	1	0	0	0	1	0	0	
+8c863b0de7104a458348409b035115970a6c69f1	2017-03-14-Cerber-from-toytyaclucomunit.top.pcap	235	1	1	0	0	0	1	0	0	
+59ec911ad651c017f6995c4b97791c6f70c55443	2017-03-14-Cerber-from-weekendlk.top.pcap	211	1	1	0	0	0	1	0	0	
+7e354f19443bb41a3777b545a37de31d0b24dd34	2017-03-14-Kovter-malspam-traffic.pcap	4192	14	23	1	10	8	11	2	1	Possible C2 check-ins | Possible scan activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual binary HTTP transfer
+d1a8d2db4c99a25657bccc0a78ecfcbfd467dd9a	2017-03-14-hancitor-malspam-traffic.pcap	18055	37	29	1	10	5	7	3	1	Possible C2 check-ins | Unusual connection activity | Unusual data transfer | Unusual traffic profile | Unusual traffic profile
+63fa988b9f2c3f941d413303ff01a77f767c6994	2017-03-15-Cerber-from-fkauueeepla.top.pcap	248	1	1	0	0	0	1	0	0	
+c9a0f031e6a07e05996c551ea50c9be380a25303	2017-03-15-Cerber-from-ponmaredimare.top.pcap	245	1	1	0	0	0	1	0	0	
+2c363f6909a41b25fa50daa183857760d2bd6051	2017-03-15-Cerber-from-ubisortdasert.top.pcap	227	1	1	0	0	0	1	0	0	
+f2ac713570d9b55fbcccae6b9c129e076f41ff8d	2017-03-15-EITest-Rig-EK-sends-Revenge-ransomware.pcap	273	3	4	0	1	1	2	0	0	Unusual connection activity
+0d4d1098f89bd1d313d10eafccb1b473c7efc5e7	2017-03-15-Hancitor-malspam-traffic.pcap	16146	11	19	0	2	2	6	1	0	Unusual data transfer | Unusual traffic profile
+f54afb0dffa2500fcabed0426f4ac34978ed0502	2017-03-15-pseudoDarkleech-Rig-EK-sends-Cerber-1st-run.pcap	2791	3	5	0	1	1	3	0	0	Unusual connection activity
+c83877e3d164792f552b5366cd0e13717507690a	2017-03-15-pseudoDarkleech-Rig-EK-sends-Cerber-2nd-run.pcap	929	3	4	0	1	1	2	0	0	Unusual connection activity
+39f5dc78b1a220ce7888c3319cea07bdf64114d0	2017-03-15-unidentified-campaign-Rig-EK-sends-DELoader.pcap	4137	10	20	0	2	2	5	0	0	Unusual connection activity | Unusual TCP retries
+176e747a00abf4ab83806ede1dec2ec6514cd67f	2017-03-16-Hancitor-malspam-traffic.pcap	16191	16	19	1	4	4	6	2	0	Unusual data transfer | Unusual connection activity | Unusual traffic profile | Unusual traffic profile
+fb00987553ab639a15ff6b8c59224958b681d5c4	2017-03-20-Cerber-from-bobdomjda.top.pcap	278	1	1	0	0	0	1	0	0	
+fb6e69452bb56bb49b98d12e16796f8f6453240d	2017-03-20-Cerber-from-letrockstadawsa.top.pcap	301	1	1	0	0	0	1	0	0	
+81904e5c82657df40128e946f95f585d6321f58f	2017-03-20-Cerber-from-sonicfopase.top.pcap	277	1	1	0	0	0	1	0	0	
+8494d129ebd88553cb1fbcad3a82be65265baca6	2017-03-20-EITest-Rig-EK-sends-Cerber-ransomware.pcap	2815	3	5	0	1	1	3	0	0	Unusual connection activity
+75d7b1cad15193495cc9fc2450ff5733ed4d955c	2017-03-20-pseudoDarkleech-Rig-EK-sends-Cerber-ransomware.pcap	2640	3	4	0	1	1	2	0	0	Unusual connection activity
+f510b5747f45cf166fcee25596097e450c4f83ff	2017-03-21-Cerber-from-dboosajqn.top.pcap	275	1	1	0	0	0	1	0	0	
+733f3e27bc4bd0b81e9cda197a556089fb9f8c55	2017-03-21-Cerber-from-yunityreyrehol.top.pcap	272	1	1	0	0	0	1	0	0	
+cd98bb259f6b95134401b8542f9a01025d52020a	2017-03-22-Portuguese-invoice-malspam-traffic.pcap	9199	6	2	2	2	2	1	0	0	Unusual traffic profile | Unusual traffic profile
+b02264c60a102a86295e3c88057f8ac7ef6cd114	2017-03-23-quantum-code-malspam-1st-run.pcap	41	2	1	0	1	1	1	0	0	Unusual connection activity
+7081dfda214b3b9548226d06cb40058f9c3b2a7f	2017-03-23-quantum-code-malspam-2nd-run.pcap	46	2	1	0	1	1	1	0	0	Unusual connection activity
+eb837e6f7b8d29bed83573c0bc362e9803222dd4	2017-03-23-quantum-code-malspam-3rd-run.pcap	40	1	0	0	0	0	1	0	0	
+501b465c2b6b713d4e92a01570a6e4d8d9d1eef2	2017-03-24-Ceber-from-chromebewfk.top-using-attachment.pcap	2417	2	1	0	1	1	3	0	0	Unusual connection activity
+414d8c2f9d27c51e3274a493af7369629f2a8ce6	2017-03-24-Ceber-from-gooolgeremf.top.pcap	399	1	1	0	0	0	1	0	0	
+e3485f9cc8832a5dbbbfd8906c9817eb643aa226	2017-03-24-Cerber-from-voperforseanx.top-using-chrome_update.pcap	2217	2	1	0	1	1	3	0	0	Unusual connection activity
+ac1ae76aece7c764bba5280d1fe9e44d7e3c9bb1	2017-03-27-Cerber-from-chromefastl.top.pcap	282	1	1	0	0	0	1	0	0	
+8a5bc6f28ed1da28024bce8a3835b9fd88d3e8f4	2017-03-27-Cerber-from-chromehakc.top.pcap	299	1	1	0	0	0	1	0	0	
+61e6d1db10cac7d4af512fa2ddcd0e6c8ca84b59	2017-03-27-Cerber-from-fake-chrome-page.pcap	981	2	4	0	1	1	3	0	0	Unusual traffic profile
+0791083e1ddfb5642babca0328b3045cabaec737	2017-03-27-Cerber-from-hoopcinezc.top.pcap	401	1	1	0	0	0	1	0	0	
+723a0c1c0ac8162b921c752422e384932cced142	2017-03-27-Cerber-from-truemityunituistep.top.pcap	358	1	1	0	0	0	1	0	0	
+d44de01e8f75564af1248125874a5d3eeb48994f	2017-03-28-Cerber-from-truemityunituistep.top.pcap	342	1	1	0	0	0	1	0	0	
+39c5b48e0fe93db1eae2704f419275463d15bd71	2017-03-28-EITest-Rig-EK.pcap	1288	6	7	1	1	1	3	1	0	Unusual connection activity
+99c155791ffb1e768c90b394a718486087a4beed	2017-03-29-Cerber-from-fake-chrome-page.pcap	377	1	1	0	0	0	1	0	0	
+6f02017398ab9e5110449117f61968f00da20d64	2017-03-29-Cerber-from-newsectorbs.top.pcap	308	1	1	0	0	0	1	0	0	
+6ae4a3dd41aeaf8a21f668a9c41f9ff72eb32b86	2017-03-29-Cerber-from-polkiuj.bid.pcap	250	1	1	0	0	0	1	0	0	
+af79647e22f40a29060e6e9d7ba44de713f05949	2017-03-29-Hancitor-malspam-traffic.pcap	15601	21	20	1	5	4	10	4	0	Unusual connection activity | Unusual data transfer | Unusual traffic profile | Unusual connection activity
+8c70af610cb1674edba6b10bee85fe010f14427b	2017-03-30-Dridex-confirmation-letter-Dridex-traffic.pcap	1521	16	14	3	7	2	3	1	0	Unusual connection activity | Unusual traffic profile
+30a2adaf1297e496231ed1d06d0549e1785a5aed	2017-03-30-Terror-EK-traffic.pcap	1494	2	5	0	1	1	2	0	0	Unusual connection activity
+87b1f080b97b654364005cba84ac614ac621ba67	2017-03-30-booking-malspam-Dridex-traffic.pcap	254	3	1	0	1	1	1	1	0	Unusual traffic profile
+795255b27d08fc915abce442023ac196a1dfa9ce	2017-03-31-Cerber-from-fake-chrome-page.pcap	579	2	3	0	0	0	2	0	0	
+ab90e35c7c24247eca55631503bb6a8cdc8ce524	2017-03-31-Cerber-from-fffgooaldq.top.pcap	328	1	1	0	0	0	1	0	0	
+34e2a891c6efaccfc1446b41da6bbc8dac3ec084	2017-03-31-Cerber-from-ffjoleedas.top.pcap	395	1	1	0	0	0	1	0	0	
+0e5993e53519e7a62d152e22d9abfaf2fa8fbdd5	2017-03-31-Cerber-from-jhdgh.site.pcap	484	1	1	0	0	0	1	0	0	
+cfa5d5ba24e7581b83cf91aaa88f99b8bdb04ad9	2017-03-31-Cerber-from-jhdgh.trade.pcap	334	1	1	0	0	0	1	0	0	
+ddeeb15d7a4740347b1aff3be1e9afecbce41b48	2017-04-03-DHL-malspam-traffic.pcap	14240	121	202	2	5	5	3	0	0	Possible scan activity | Unusual connection activity | Unusual traffic burst | Unusual traffic burst | Unusual traffic profile
+9c11d8e4f172c73e2fd82d0932ccb61a8b3103c1	2017-04-03-EITest-Rig-EK-sends-matrix-ransomware-variant.pcap	1310	6	7	1	1	1	3	1	0	Unusual connection activity
+2e91438812ec33cfad3b3a6bfd36e24d788bfab4	2017-04-03-Hancitor-malspam-traffic.pcap	789	6	6	2	3	2	6	2	0	Unusual connection activity | Unusual data transfer
+613925eb0b66e62d3dafd34eded35a2052ae6e28	2017-04-04-Cerber-Kovter-malspam-traffic.pcap	7319	26	42	1	15	12	17	4	0	Unusual connection activity | Possible scan activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual TCP retries | Unusual connection activity | Unusual TCP retries | Unusual connection activity | Unusual traffic profile
+8794de8537379919dd67aa4c297e0891083a2148	2017-04-04-Cerber-from-bkasioqpz.top.pcap	327	1	1	0	0	0	1	0	0	
+dbc73c401d853eba739d93632d32d7b807ccf671	2017-04-04-Cerber-from-jhdgh.online.pcap	279	1	1	0	0	0	1	0	0	
+55bcef0ad6c023527e80fcc35097630737fd8292	2017-04-04-Cerber-from-nowsunnygk.top.pcap	320	1	1	0	0	0	1	0	0	
+d978160f26614738d381d467af28a5a14fc834bb	2017-04-04-Hancitor-malspam-traffic.pcap	16347	23	24	1	5	3	10	4	0	Unusual connection activity | Unusual data transfer | Unusual traffic profile
+803f70440b4326a7718631c6c8e951a31cd7c93c	2017-04-05-Cerber-Kovter-malspam-traffic.pcap	3443	15	19	1	9	7	11	1	0	Possible scan activity | Unusual TCP retries | Unusual TCP retries | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual binary HTTP transfer
+46c865f0b54fcf786f50f9d090833be4c67344b8	2017-04-05-Cerber-from-gerbnopesa.top.pcap	419	1	1	0	0	0	1	0	0	
+1fc5a6f15d025b1bd4c3674052c291d048a6607a	2017-04-05-Cerber-from-jhdgh.club.pcap	505	1	1	0	0	0	1	0	0	
+364a5b3e86f73aa944b133d73f96a02655942029	2017-04-05-Cerber-from-jhdgh.download.pcap	496	1	1	0	0	0	1	0	0	
+11eb0635cb181986fe4e45f9db7fd7d9a2e44dc8	2017-04-05-Cerber-from-opennewsnz.top-as-fake-Chrome-update.pcap	493	1	1	0	0	0	1	0	0	
+6066b03fc0b39d2fa0613171c1b96adb939d793f	2017-04-05-Cerber-from-opennewsnz.top.pcap	381	1	1	0	0	0	1	0	0	
+99164a1937fc3c324448ba07cf635b14dfe7234b	2017-04-05-Hancitor-malspam-traffic.pcap	15955	12	18	1	3	2	4	1	0	Unusual data transfer | Unusual traffic profile
+37a6d519a618036ce5dfd73f8a7ddeeb6fb597ea	2017-04-05-Terror-EK-sends-Andromeda-1st-run.pcap	341	3	5	1	1	1	2	0	0	Unusual data transfer
+c21dbb42049834d022f6dd4384eb96c3c15cb7f2	2017-04-05-Terror-EK-sends-Andromeda-2nd-run.pcap	698	5	6	2	1	1	4	0	0	Unusual data transfer
+b272690a67387a798513bc1620e84885ad8ff337	2017-04-05-malspam-traffic.pcap	3530	6	8	1	3	3	5	1	1	Possible C2 check-ins | Unusual connection activity | Unusual traffic profile
+9177049cd948f48e7b3dbcff7eb1f426a93e96a4	2017-04-06-Cerber-from-resettinfgd1991.gdn.pcap	679	1	1	0	0	0	1	0	0	
+2e2960640ef46c0ca6d7405ac9df9de7fd1a6c3a	2017-04-06-Cerber-from-resettinfgd1991.trade.pcap	259	1	1	0	0	0	1	0	0	
+5705c6884a3e4c354f99c771444b3cb0da1b90fc	2017-04-06-Cerber-ransomware-from-sunfloridjk.top-thru-fake-Chrome-page.pcap	4971	16	46	1	3	3	2	0	0	Unusual connection activity | Unusual TLS activity | Unusual traffic burst
+2ac1ac40b02da13b85b89e954b7dac2888fa6e70	2017-04-06-EITest-Rig-EK-sends-matrix-ransomware-variant.pcap	993	6	7	1	3	2	3	1	0	Unusual traffic profile | Unusual UDP timing
+75f7427fd4ed46e85cc572ba90de114941e44010	2017-04-07-1st-run-EITest-campaign-HoeflerText-popup-sends-Spora-ransomware.pcap	278	3	2	0	1	1	1	0	0	Unusual traffic profile
+31591e8bca4f976b438f04cbd3ca2f5633763c59	2017-04-07-1st-run-EITest-campaign-Rig-EK-sends-Matrix-ransomware-variant.pcap	832	6	6	1	1	1	2	1	0	Unusual connection activity
+da765c84d74b0ff517d8e52530143be39b72b65e	2017-04-07-2nd-run-EITest-campaign-HoeflerText-popup-sends-Spora-ransomware.pcap	228	3	3	0	1	1	2	0	0	Unusual traffic profile
+263bf6b4b795ac1c7b120f9d06b0d44edd1355af	2017-04-07-2nd-run-EITest-campaign-Rig-EK-sends-Matrix-ransomware-variant.pcap	784	6	6	1	1	1	2	1	0	Unusual connection activity
+3515c6eef9eea12a26aeed3304422024b0812c9d	2017-04-07-3rd-run-EITest-campaign-HoeflerText-popup-sends-Spora-ransomware.pcap	149	2	2	0	0	0	1	0	0	
+de1821a0df40e8ab5f67cdf87eec76712cafd773	2017-04-07-3rd-run-EITest-campaign-Rig-EK-sends-Matrix-ransomware-variant.pcap	649	4	5	0	1	1	2	1	0	Unusual connection activity
+ccc20e2c70781634737d7cf0d52fbc935ad87fa1	2017-04-10-Dridex-malspam-traffic-example.pcap	374	10	7	0	1	1	4	1	0	Unusual traffic profile
+e2546144995e854b4570c8f9960af857fc782b21	2017-04-11-mole-ransomware-malspam-1st-attempt-on-a-VM.pcap	629	4	6	1	0	0	1	0	0	
+3138efff6bf4e2b2d63b94f39d3cba20d48823a4	2017-04-11-mole-ransomware-malspam-2nd-attempt-on-a-physical-host.pcap	391	4	7	1	0	0	2	0	0	
+adba95a7003f7ecd76fac089b3f8a91e834f3ad1	2017-04-11-retreiving-ransomware-binaries-from-fake-office-portal-pages.pcap	127	4	3	0	0	0	4	0	0	
+68e02a27d171246747d272bfe4a9a8e4826dc8d2	2017-04-13-blank-slate-malspam-sends-Cerber-ransomware.pcap	2391	3	3	0	2	2	3	0	0	Unusual connection activity | Unusual traffic profile
+5be496b43125cabc14f72c352a6a7b61eacba0e1	2017-04-13-what-seems-like-Rig-EK-1st-run.pcap	502	3	5	0	1	1	2	0	0	Unusual connection activity
+83220c7f8bf7035f84b176a9b6f03504da952413	2017-04-13-what-seems-like-Rig-EK-2nd-run.pcap	1065	3	7	0	1	1	3	0	0	Unusual connection activity
+d1706bf4daeaf958efd6f20d3db31989b69dc867	2017-04-14-Rig-EK-traffic.pcap	285	2	3	0	0	0	1	0	0	
+28e9a59e87bf71e6ec17ae46ef6474046275c0f8	2017-04-14-Terror-EK-traffic.pcap	391	2	5	0	0	0	2	0	0	
+ae99439d8dbfe56e01b16d8b805bb6b85f01bbcc	2017-04-15-EITest-HoeflerText-popup-sends-Spora-ransomware.pcap	187	3	2	0	0	0	1	0	0	
+fd3399a87a4d813daa5409f1bfb9f550a585f13e	2017-04-15-EITest-Rig-EK-traffic.pcap	12155	22	40	12	12	4	32	0	0	Unusual TCP retries | Unusual DNS activity | Unusual traffic profile | Unusual binary HTTP transfer
+9ee965ab93327e87d92a36aaa4cbb1067d18abaa	2017-04-16-EITest-HoeflerText-popup-sends-Spora-ransomware.pcap	219	3	2	0	0	0	1	0	0	
+a1c9a68aae147b0a64fe7985af95e9bd45e02cf6	2017-04-16-EITest-Rig-EK-traffic.pcap	1562	5	8	3	1	1	4	0	0	Unusual DNS activity
+292515595cafc3a89d3724735d3546c67e9abfe8	2017-04-18-EITest-HoeflerText-popup-traffic.pcap	318	5	4	0	0	0	2	0	0	
+8ff22e3774645c593cbddf4798b924eb9b344be6	2017-04-18-EITest-Rig-EK-traffic.pcap	22615	17	24	7	5	4	6	0	0	Unusual DNS activity | Unusual traffic profile | Unusual traffic profile | Unusual binary HTTP transfer
+e9dc19ce257e8354e8768e63b227e57b3e045920	2017-04-18-USPS-malspam-js-file-post-infection-traffic.pcap	18790	92	195	2	23	23	6	0	0	Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual upload volume | Unusual traffic profile | Unusual connection activity | Unusual traffic profile | Unusual traffic profile | Unusual traffic profile | Unusual binary HTTP transfer | Unusual traffic profile | Unusual connection activity | Unusual traffic profile | Unusual traffic profile | Unusual traffic profile | Unusual connection activity | Unusual connection activity | Unusual traffic profile | Unusual traffic burst | Unusual traffic profile
+3bb64131ff8c482a85fc64956eb4599df6c96697	2017-04-18-USPS-malspam-sends-exe-file-with-post-infection-traffic.pcap	2643	11	14	1	3	2	3	0	0	Unusual TLS activity | Unusual traffic profile
+bb6194b708a65b75b58c499ff7b82c69b308762c	2017-04-18-USPS-malspam-sends-zipped-js-file-no-post-infection-traffic.pcap	83	3	3	0	0	0	2	0	0	
+2c373f5ee1d891e290c5a43f85b890757a816d45	2017-04-18-USPS-malspam-zipped-js-from-answer-photo.com.pcap	1070	4	4	1	1	1	6	0	0	Unusual binary HTTP transfer
+b376844b937d6c5e02070756e80f28d8c6f80140	2017-04-18-fake-Word-online-page-at-mattsfotoalbum.de-no-post-infection-traffic.pcap	546	3	2	0	0	0	2	0	0	
+53960a5c007fb3b328b37cbb3fee7b99604c3b72	2017-04-19-Dridex-malspam-traffic-example.pcap	1800	5	8	0	3	3	2	0	0	Unusual connection activity | Unusual connection activity | Unusual traffic profile
+16bfce9b82822fd4cad9e9a23c1f9aacf43837e6	2017-04-19-USPS-malspam-traffic-1-of-2.pcap	20242	124	228	2	41	25	6	0	0	Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Possible scan activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual TCP timing | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual traffic profile | Unusual upload volume | Unusual binary HTTP transfer | Unusual traffic burst
+f2834d6d3dfa0a35fd2a85eb677bb0f20faee601	2017-04-19-USPS-malspam-traffic-2-of-2-Panda-Banker-only.pcap	2789	14	11	1	6	3	1	1	0	Unusual connection activity | Unusual TLS activity | Unusual traffic profile
+4b2f787c6cdc8ef46082026927a45a0cf2f33216	2017-04-20-Cerber-from-badwerkad.top.pcap	2725	2	1	0	1	1	3	0	0	Unusual connection activity
+251498f6dcaa605671af1b2de41a342a87a3cc2f	2017-04-20-EITest-HoeflerText-popup-sends-Spora-ransomware.pcap	235	2	2	0	0	0	1	0	0	
+865e77aa808d8f7657af5a86a9badc8c6f3b8cd2	2017-04-20-EITest-Rig-EK-sends-Quant-Loader.pcap	862	4	5	0	0	0	2	0	0	
+b21f6a919cef8c0907bcded30cbe5f352b5b1d91	2017-04-21-Locky-malspam-traffic.pcap	330	3	3	0	1	1	2	1	0	Unusual data transfer
+a10ae570c98e683b273072f73380d7a1a997fd6b	2017-04-21-parking-service-malspam-traffic-1st-run.pcap	1416	5	13	1	1	1	4	0	0	Unusual TLS activity
+2d43995ddf5e169df2eb99c41f0fbcfeec38bc4e	2017-04-21-parking-service-malspam-traffic-2nd-run.pcap	1857	5	13	1	2	2	4	0	0	Unusual TLS activity | Unusual binary HTTP transfer
+eea79e6020ce471065fc4ad530dd4b39f1db7390	2017-04-24-Hancitor-malspam-traffic.pcap	11995	13	17	1	2	2	11	1	0	Unusual connection activity | Unusual data transfer
+486358605b96d97f4022664551e0cfad6bd04bb0	2017-04-25-Good-man-campaign-Rig-EK-sends-Latentbot.pcap	1259	4	9	0	1	1	6	0	0	Unusual connection activity
+7602620220717788e57b1d5ff5d47890bac480c6	2017-04-25-Smoke-Loader-post-infection-traffic.pcap	533	10	11	2	1	1	1	0	0	Unusual data transfer
+c8ff257c0aa7d0f75bd00819a89dc0155b2be84d	2017-04-26-Hancitor-malspam-traffic.pcap	9448	17	17	1	6	4	7	3	0	Unusual connection activity | Unusual data transfer | Unusual traffic profile | Unusual service activity
+254ff298e7ac30c00b2a8d87735ec257d817041e	2017-04-26-USPS-malspam-5-different-zip-files-show-5-different-file-hashes.pcap	96	2	2	0	1	1	6	0	0	Unusual TCP timing
+f41762672a1a3f78ceb78799f152124c496e113d	2017-04-26-USPS-malspam-traffic-1st-run.pcap	788	5	5	1	1	1	7	0	0	Possible scan activity
+057d8b3ed09dcd5f7e155689242db726eba3daf5	2017-04-26-USPS-malspam-traffic-2nd-run.pcap	1091	5	7	1	2	2	9	0	0	Possible scan activity | Unusual data transfer
+dda8d43a484171eae835450b08c28cecb63918a3	2017-04-27-Blank-Slate-uses-Word-doc-for-CVE-2017-0199.pcap	417	2	3	0	1	1	1	0	0	Unusual traffic profile
+b9c0f23edfe906f6f8a2161db946fc67e1b6b3a5	2017-04-27-Cerber-from-37kddsserrt.xyz.pcap	308	1	1	0	0	0	1	0	0	
+93c46620c91aff75a83325eba385dc08cbbb9742	2017-04-27-Cerber-from-castrokolaz.top.pcap	26	1	1	0	0	0	1	0	0	
+e0618557e1ad38c90b2aa21ad2404d9be676ec42	2017-04-27-Cerber-from-wowaskopoq.top-1-of-2.pcap	1572	2	1	0	1	1	3	0	0	Unusual connection activity
+4ff766e122b4cc1d2e67395a221999de91cece75	2017-04-27-Cerber-from-wowaskopoq.top-2-of-2.pcap	367	1	1	0	0	0	1	0	0	
+30540e0f3da1b45084bf745c2f90e53f1a93ed9f	2017-04-28-UPS-malspam-traffic.pcap	785	5	3	0	1	1	2	1	0	Unusual traffic profile
+56d2456648df8788e8ba862f28fdedf23ae9e7bf	2017-04-29-CVE-2017-0199-attempt-from-horsezangd.top.pcap	427	3	4	0	0	0	1	0	0	
+85ddfff3610675d3e4e20219a296abfea11ca4c0	2017-04-29-Cerber-from-37kddsserrt.pw.pcap	438	1	1	0	0	0	1	0	0	
+20fb4928bf3a6477b54cdbd3dfef6d72833e3200	2017-04-29-Cerber-from-37kddsserrt.xyz.pcap	468	1	1	0	0	0	1	0	0	
+01dc31b9b2862338a2f9ff294822495bb9e3805b	2017-04-29-Cerber-from-horsezangd.top.pcap	582	1	1	0	0	0	1	0	0	
+a6f9cdea544cc29ec861d1235e3f01e19ccf1709	2017-04-30-Cerber-from-kingzoned.top.pcap	440	1	1	0	0	0	1	0	0	
+41a1c6cc2fdd12edc2ad8bb1e0bcd6c4d4a941bb	2017-05-01-Cerber-from-kingzoned.top.pcap	2681	2	1	0	1	1	3	0	0	Unusual connection activity
+905ea248f72f7d5f1c4a378f566e87273259489b	2017-05-01-Cerber-from-seahomevb.top.pcap	2504	2	1	0	1	1	3	0	0	Unusual connection activity
+9365ed7301b808f56e28752e51d9bf59b7923b42	2017-05-01-Hancitor-malspam-traffic.pcap	700	5	4	1	1	1	4	1	0	Unusual data transfer
+20b38583b922b948d0d6c7cadeafca44998cdb52	2017-05-01-Mordor-from-seahomevb.top.pcap	53	3	2	0	0	0	1	0	0	
+27adef7981293e7a842f7c6681e131924353be76	2017-05-02-Hancitor-malspam-traffic.pcap	537	6	4	1	2	1	2	1	0	Unusual data transfer
+947a1d8b9592087f73c186b1abedb6b83c4d3714	2017-05-02-Mordor-from-seahomevb.top.pcap	66	3	3	0	0	0	1	0	0	
+3514e818e72f4ea8caa60c3f7cfce96742714291	2017-05-03-GlobeImposter-ransomware-variant-from-newfornz.top.pcap	292	1	1	0	0	0	1	0	0	
+05783a9be74c1f121689e3ea4c37654c3f68c754	2017-05-04-Cerber-from-gangvooloq.top.pcap	1493	2	1	0	1	1	3	0	0	Unusual connection activity
+96bdc815310edadd3b4aa24ca4a7211fb7176c7b	2017-05-04-Hancitor-malspam-traffic.pcap	11640	14	20	1	4	3	3	1	0	Unusual data transfer | Unusual traffic profile | Unusual traffic profile
+76e68a1912d1b6336a8f6ca627d34d6a9404910c	2017-05-04-fake-Adobe-Flash-player-site.pcap	1205	3	8	0	0	0	1	0	0	
+5f8a252fa94f47acdd51cac2b407d00f41ff1541	2017-05-05-Cerber-from-4rebaopfgrewe.top.pcap	2569	3	1	2	1	1	3	0	0	Unusual connection activity
+1423c04ef12486e48e1bf3008e584196b5ff9a84	2017-05-05-Cerber-from-batypli3werty.top-1-of-2.pcap	2943	3	1	2	1	1	3	0	0	Unusual connection activity
+674b94194e642baa453f67e82cff0a7656db507d	2017-05-05-Cerber-from-batypli3werty.top-2-of-2.pcap	2619	3	1	2	1	1	3	0	0	Unusual connection activity
+b6d74f5c5794dcfdb428b5e73f111f139379e4a9	2017-05-05-Cerber-from-gangvooloq.top.pcap	2714	2	1	0	1	1	3	0	0	Unusual connection activity
+17331f8e28f2de3b01678955e4849efacbf44365	2017-05-05-Cerber-from-johnalmcx.top-1-of-2.pcap	2714	3	1	2	1	1	3	0	0	Unusual connection activity
+d2124a29dff127d5eb674b7558ebc19263994d6e	2017-05-05-Cerber-from-johnalmcx.top-2-of-2.pcap	2491	3	1	2	1	1	3	0	0	Unusual connection activity
+bda459d9920bfd2f359ad18eebfb8a3cbbe2f2e2	2017-05-05-Cerber-from-oudiautimativc.top.pcap	2880	2	1	0	1	1	3	0	0	Unusual connection activity
+83ca3d9e903d8409a832a89804f4d906cd371bfa	2017-05-08-Cerber-from-douruinityduade.xyz.pcap	2517	2	1	0	1	1	3	0	0	Unusual connection activity
+cb419a5e203beaffce8df4fdca8ea3273c2e0829	2017-05-09-Cerber-from-douruinityduade.pw.pcap	2474	2	1	0	1	1	3	0	0	Unusual connection activity
+38ff21c647777926681775dddd62d6cae1af2901	2017-05-09-Cerber-from-wscfgfr23azfg.top.pcap	2547	2	1	0	1	1	3	0	0	Unusual connection activity
+673ed5569a491d98a2da90a9cb6a24ecea2089a3	2017-05-09-GlobeImposter-from-mopooland.top.pcap	157	1	1	0	0	0	1	0	0	
+510e22cdac268ce2bc526f5d9c9df89a0e7ff433	2017-05-09-Hancitor-malspam-traffic.pcap	7629	14	16	1	4	3	6	1	0	Unusual connection activity | Unusual data transfer | Unusual traffic profile
+8510cb386538812aedf48cea08ee1879faba9a36	2017-05-09-Rig-EK-sends-Bunitu.pcap	861	6	5	1	2	1	2	0	0	Unusual traffic profile
+273f5fb4f4095391c32f451ff911c346c1047d4a	2017-05-10-Cerber-from-uityeerastyremei.pw.pcap	2807	2	1	0	1	1	3	0	0	Unusual connection activity
+ca12f1fd70c857b72857f1c41574a39c8a834f4a	2017-05-10-Cerber-from-weekdkla.top.pcap	2500	2	1	0	1	1	3	0	0	Unusual connection activity
+c3030600725c34aed033c3e9d39c3437d03040d0	2017-05-10-GlobeImposter-from-sousedopac.top.pcap	196	1	1	0	0	0	1	0	0	
+6f78d15b3e240fddf89d0e766de794f0ac41cf74	2017-05-10-Hancitor-malspam-traffic.pcap	8946	36	31	1	14	8	5	2	1	Possible C2 check-ins | Unusual TCP retries | Unusual TCP retries | Unusual connection activity | Unusual data transfer | Unusual traffic profile | Unusual traffic profile | Unusual traffic profile
+d07d59b4c9dd93def428ac7c90eb6fdd4a3a1dd0	2017-05-10-Rig-EK-sends-Ramnit-1st-run.pcap	2172	9	13	1	2	2	3	1	0	Unusual connection activity | Unusual connection activity
+9bae1abc64e83fa63908a9af6856e3122590ee64	2017-05-10-Rig-EK-sends-Ramnit-2nd-run.pcap	1511	4	6	1	0	0	2	1	0	
+d7a47cfa94476f4de0b0c549585d5b93146c9197	2017-05-11-Fedex-malspam-sends-Kovter.pcap	2054	10	12	0	2	1	5	0	0	Possible scan activity
+55405f589de51693c06181842dd71d2b3a49d224	2017-05-11-Jaff-rasomware-from-phinamco.com.pcap	245	1	1	0	0	0	1	0	0	
+2ba3b89b3bea6d1769fa4599115783d520f35192	2017-05-12-Cerber-from-momendfakol.top.pcap	2543	2	1	0	1	1	3	0	0	Unusual connection activity
+9ea08da3b94784ac06ecc25f48f1ab16ae757581	2017-05-12-Cerber-from-unityqueryzouneasty.pw.pcap	2559	2	1	0	1	1	3	0	0	Unusual connection activity
+d03afe4873b80811f5bdfb7166d376526fb22060	2017-05-12-FedEx-malspam-traffic.pcap	7124	38	33	1	21	12	22	10	0	Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Possible scan activity | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual data transfer
+e48f8f00b4537ebc8ad721cb4addc9bc77eae636	2017-05-12-Rig-EK-1st-run.pcap	448	2	4	0	0	0	2	0	0	
+9e91f785e95854b4f888d2260be9d5f1465f124d	2017-05-12-Rig-EK-2nd-run.pcap	372	2	4	0	0	0	2	0	0	
+7a54322b0715008b4709c61b10e467f98235cb03	2017-05-12-Rig-EK-3rd-run.pcap	321	2	4	0	0	0	2	0	0	
+ffa9ef4b5f86316af4cc308e5b0ee8c933196d29	2017-05-12-Rig-EK-4th-run.pcap	271	2	4	0	0	0	2	0	0	
+5fc28b8a0ba84edcc753a8818ae6b96d2007bddc	2017-05-12-Rig-EK-5th-run.pcap	239	2	3	0	0	0	1	0	0	
+bf5ac9d9a87840a1680b464dfc3d0bbd7c5d194d	2017-05-15-jaff-ransomware-traffic.pcap	184	2	1	0	1	1	1	0	0	Unusual traffic profile
+6221ad732896ac044459af61e4a38b3604b88053	2017-05-16-Hancitor-malspam-traffic.pcap	15674	16	16	2	5	3	5	2	0	Unusual connection activity | Unusual data transfer | Unusual traffic profile
+01f55ef9352dd39370a58c1c2349680c450cbaba	2017-05-16-Jaff-ransomware-malspam-traffic.pcap	124	2	1	0	1	1	1	0	0	Unusual traffic profile
+8afe6e3507af9973149aca99981bcd829d0ddc7d	2017-05-17-1st-run-EITest-HoeflerText-popup-sends-Spora-ransomware.pcap	408	4	5	0	0	0	1	0	0	
+aadfeb7ab9530f95c21a8f44d21bb80e9cfdd30e	2017-05-17-2nd-run-EITest-HoeflerText-popup-sends-Spora-ransomware.pcap	355	4	5	0	0	0	1	0	0	
+5990827874b5cf1c5efa954e1113b04016b77449	2017-05-17-3rd-run-EITest-HoeflerText-popup-sends-Spora-ransomware.pcap	384	4	5	0	0	0	1	0	0	
+fc6440ebfce511f692bbdb5cb188ab122d769306	2017-05-18-WannaCry-ransomware-using-EnternalBlue-exploit.pcap	46654	21	34	31	11	11	3	0	0	Unusual connection activity | Unusual traffic burst | Unusual traffic burst | Unusual connection activity | Unusual traffic burst | Unusual connection activity | Unusual upload volume | Unusual connection activity | Unusual upload volume | Unusual upload volume | Unusual connection activity
+5a782386889e3665de4338c2893e18dad2bd14f5	2017-05-22-Jaff-ransomware-malspam-traffic.pcap	181	2	1	0	1	1	1	0	0	Unusual traffic profile
+176f470ec277b4fc2d88eb566b75fe8f464dfcfd	2017-05-23-Jaff-ransomware-malspam-traffic.pcap	247	2	1	0	1	1	1	0	0	Unusual traffic profile
+e71d90af7233ed69e169c2683a68e12b785d41de	2017-05-24-Jaff-ransomware-malspam-traffic.pcap	228	2	1	0	1	1	2	0	0	Unusual traffic profile
+a9797a2d298252ba186ecb05b96fe8d61ab3a4fe	2017-05-25-EITest-Rig-EK-sends-Mole-ransomware-after-naturalhealthonline.com.pcap	298	3	4	0	0	0	1	0	0	
+f86bc324a6c2dcc038f6f6f985ccdfc4d8e69c1f	2017-05-25-EITest-script-for-tech-scam-after-activaclinics.com-UK-based-traffic.pcap	317	3	4	0	0	0	1	0	0	
+0f5ddd1daf2e5bf1b8ff6f748746f42df880c174	2017-05-25-EITest-script-for-tech-scam-after-activaclinics.com-US-based-traffic.pcap	838	3	4	0	0	0	1	0	0	
+7803b16871d99c35ae1c1975246f1d4c167889da	2017-05-25-EITest-script-for-tech-scam-after-naturalhealthonline.com-US-based-traffic.pcap	827	3	4	0	0	0	1	0	0	
+1ed809b1a8c618aff2896c07480dd29ca3e0b04b	2017-05-25-Hancitor-malspam-1st-run.pcap	10741	26	21	1	16	5	7	3	1	Possible C2 check-ins | Unusual connection activity | Unusual data transfer | Unusual traffic profile | Unusual connection activity
+f322d84f777b2f6df0975e6a172a23550b0e149b	2017-05-25-Hancitor-malspam-2nd-run.pcap	4079	18	8	1	11	5	4	3	1	Possible C2 check-ins | Unusual data transfer | Unusual connection activity | Unusual data transfer | Unusual connection activity
+11d9f397445c378754a2f1ee6252352373d5882b	2017-05-25-Jaff-ransomware-malspam-traffic.pcap	209	2	1	0	1	1	1	0	0	Unusual traffic profile
+29a5d0b50be3cb08fbee6e1b83e0940c44ccef9b	2017-05-26-DHL-malspam-traffic.pcap	1958	8	17	1	0	0	3	0	0	
+4648cf06bc8cb533be9a2a682a18b9ff99f83dc5	2017-05-26-EITest-Rig-EK-sends-Cerber-after-intothebluefishing.com.pcap	2642	3	4	1	1	1	2	0	0	Unusual connection activity
+7f8742609a23ccada627e3e6c5da4b12648a5018	2017-05-26-EITest-script-for-HoeflerText-popup-after-naturalhealthonline.com.pcap	118	1	1	0	0	0	1	0	0	
+2f196efbfe7ca0d73d0c0bb212ab390d66752d8a	2017-05-26-EITest-script-for-tech-scam-after-intothebluefishing.com-UK-based-traffic.pcap	393	3	6	0	1	1	1	0	0	Unusual traffic profile
+da56c8ca08f4ea02acc0b06b5ffc73ed392ef418	2017-05-26-EITest-script-for-tech-scam-after-intothebluefishing.com-US-based-traffic.pcap	745	3	4	0	0	0	1	0	0	
+b728299525053eb1bc0b571f2cad709b14070a87	2017-05-29-EITest-script-for-tech-scam-after-amormariano.com.br-UK-based-traffic.pcap	518	3	4	0	0	0	1	0	0	
+28bbcefd70419cd310d1c204fd139765946617b3	2017-05-30-EITest-script-for-tech-scam-after-amormariano.com.br-US-based-traffic-1st-run.pcap	944	3	4	0	0	0	1	0	0	
+7cdc04d39c20bce78b6dcdbff6a5586ddc799340	2017-05-30-EITest-script-for-tech-scam-after-amormariano.com.br-US-based-traffic-2nd-run.pcap	992	3	4	0	0	0	1	0	0	
+615df3e412a7f9f6610b683631e6f3318d0063ae	2017-05-30-Hancitor-malspam-traffic.pcap	9549	19	15	1	5	2	5	3	0	Unusual connection activity | Unusual data transfer
+fb8399851bccfd62178951b8ea59b86f0c838f44	2017-05-30-Rig-EK-sends-Kovter-1st-run.pcap	2250	7	8	0	4	2	4	0	0	Possible scan activity | Unusual connection activity
+c0e126554e9d3d0fe64fd6acc1656579e658947c	2017-05-30-Rig-EK-sends-Kovter-2nd-run.pcap	2803	11	21	0	5	3	7	1	0	Possible scan activity | Unusual connection activity | Unusual connection activity
+b0ad9bd195e369535e291b2c557ee9bd83763fd9	2017-05-31-Hancitor-malspam-traffic.pcap	15492	24	18	1	6	3	7	3	0	Unusual connection activity | Unusual data transfer | Unusual traffic profile
+f57d090c48e4ebcb0b1fcb20670467f37a3f0cd6	2017-05-31-malspam-traffic.pcap	2400	23	5	1	16	4	2	0	0	Unusual TCP retries | Unusual TCP retries | Unusual connection activity | Unusual UDP timing
+ae356b52f034e4f2f8296c646957619fcf0a0e4e	2017-06-01-Hancitor-malspam-traffic.pcap	9424	23	23	1	7	3	7	3	1	Possible C2 check-ins | Unusual connection activity | Unusual data transfer
+44ae8232a16c4f67cd27c72b8295aef1cdfd00fe	2017-06-01-Jaff-ransomware-malspam-traffic.pcap	306	2	1	0	1	1	2	0	0	Unusual traffic profile
+4281e2d3b9de56f11e0fefcb3bfe17001436bc83	2017-06-01-ZeusPandaBanker-malspam-traffic.pcap	7183	25	23	1	10	4	2	1	0	Unusual TLS activity | Unusual connection activity | Unusual DNS activity | Unusual traffic profile
+c7e3e12a5a0044b315ab0e950aed11ff572a3d5c	2017-06-02-Dridex-malspam-traffic.pcap	581	4	4	0	2	1	1	0	0	Unusual connection activity
+bda314b1dd304249fdb9962bdbbfa62701bfa0a1	2017-06-02-Seamless-Rig-EK-sends-Ramnit-1st-run.pcap	3875	11	46	1	16	14	6	3	0	Unusual connection activity | Unusual connection activity | Possible scan activity | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual traffic profile
+1a5368a14685615c00fb3dcd6a004f5044f2edfa	2017-06-02-Seamless-Rig-EK-sends-Ramnit-2nd-run.pcap	1222	4	5	1	0	0	2	1	0	
+bc8c9104e98dfe519b085a5b0ac90c06388aced5	2017-06-05-Dridex-malspam-traffic.pcap	138	3	4	0	0	0	1	1	0	
+8ba6dac5f8dfffea4071e41b69c68980180c604b	2017-06-06-Hancitor-malspam-traffic.pcap	11598	35	34	1	25	6	9	4	0	Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual data transfer | Unusual traffic profile | Unusual traffic profile
+a82af97fd8f66229cb550abb8248fb0afaa9f064	2017-06-06-Jaff-ransomware-malspam-traffic.pcap	253	1	1	0	0	0	1	0	0	
+937be6f489add5339630613c5bbd05d4beb9070a	2017-06-06-RoughTed-Rig-EK-sends-Chthonic-1st-run.pcap	291	2	3	0	0	0	1	0	0	
+e79d2001f193a47be07d64f1419640038c3a96d0	2017-06-06-RoughTed-Rig-EK-sends-Chthonic-2nd-run.pcap	1512	4	14	0	1	1	3	0	0	Unusual data transfer
+85fa9611a7824d0b0a86855304c30c00afe69422	2017-06-07-Hancitor-malspam-traffic.pcap	9552	16	21	1	5	3	6	3	1	Possible C2 check-ins | Unusual data transfer | Unusual traffic profile
+abf66ad219f4ef48452d94a40e970c12fb5c06bf	2017-06-07-Loki-Bot-malspam-traffic.pcap	225	2	2	0	1	1	1	0	0	Unusual data transfer
+51b291825aa78df59ad837434110ba3806beafbe	2017-06-08-Hancitor-malspam-traffic.pcap	9740	15	22	1	3	2	8	3	0	Unusual connection activity | Unusual data transfer
+7dfd2c827814abaf887bb1bc6408316518b60928	2017-06-08-Portuguese-malspam-traffic.pcap	9917	12	18	1	1	1	1	0	0	Unusual traffic profile
+34fa9e5a5e403ee39d47a259bbcc2b8bdf3f93af	2017-06-09-EITest-tech-support-scam.pcap	364	3	5	0	1	1	1	0	0	Unusual traffic profile
+b4ffc69e9985160e1050037ece742820ed0e2069	2017-06-12-Hancitor-malspam-traffic.pcap	8595	34	20	1	12	5	7	3	1	Possible C2 check-ins | Unusual connection activity | Unusual data transfer | Unusual traffic profile | Unusual traffic profile
+45914e184b9d21bc34663673779f91b2eca42bba	2017-06-12-Loki-Bot-malspam-traffic.pcap	72	2	1	0	2	2	2	1	0	Unusual data transfer | Unusual connection activity
+ea3f6a3bac71ddb3315945fa434ec183c6d75544	2017-06-12-Trickbot-malspam-traffic.pcap	1547	9	9	0	3	3	1	1	0	Unusual connection activity | Unusual traffic profile | Unusual connection activity
+d4e365567d7f616729252636005cf4fa22cc076b	2017-06-12-Ursnif-malspam-traffic.pcap	557	9	3	1	10	2	2	0	0	Unusual TCP retries | Unusual connection activity
+c2516566214e81e3ede2aca5e1ebd7105beab25c	2017-06-12-payment-malspam-traffic.pcap	814	3	3	0	0	0	1	0	0	
+0afcf1107d1147030d0374395d8925dc55f9fc79	2017-06-13-Jaff-ransomware-malspam-traffic.pcap	117	2	1	1	0	0	2	0	0	
+2b7b08248b3e81ba282f41b8b401aed574f3aaf5	2017-06-14-Hancitor-malspam-traffic.pcap	11360	39	27	1	11	6	6	3	1	Possible C2 check-ins | Unusual connection activity | Unusual data transfer | Unusual traffic profile | Unusual connection activity | Unusual traffic profile
+d8853a55dd0f4598bf4fab8fd02805615d6ec5f1	2017-06-14-Trickbot-malspam-traffic.pcap	9664	31	19	0	5	3	3	2	0	Unusual TCP retries | Unusual connection activity | Unusual connection activity
+8414f04344b265fcb0b421d0f90efbd2be2c2ec1	2017-06-15-1st-run-Seamless-Rig-EK-sends-Ramnit.pcap	1273	4	9	1	2	2	2	1	0	Unusual connection activity | Unusual connection activity
+32d21f4af8886ad572fb1c2a2a14ec21f51d0ab7	2017-06-15-2nd-run-Seamless-Rig-EK-sends-Ramnit.pcap	994	3	6	0	0	0	2	1	0	
+b22ffc19f2f9f687743e1d8943d3c3ddef79bffa	2017-06-15-3rd-run-Hookads-Rig-EK-sends-Dreambot.pcap	677	2	4	0	0	0	2	0	0	
+f18de77f2a0a334454dc4fe08e152eb889c088af	2017-06-15-4th-run-Hookads-Rig-EK-sends-Dreambot.pcap	394	2	3	0	0	0	1	0	0	
+cf90c12af9c8b8aba8d43fc101b28ccc3f51fce7	2017-06-15-5th-run-Hookads-Rig-EK-sends-Dreambot.pcap	4261	4	13	0	1	1	2	0	0	Unusual TLS activity
+72798e80105c1e8ad5f5d9fbf63406342e43201e	2017-06-15-6th-run-Seamless-Rig-EK-sends-Ramnit.pcap	933	4	5	0	0	0	2	1	0	
+624f5c8b5ad374553e0eea096156f0c84339c473	2017-06-15-Hancitor-malspam-traffic.pcap	13301	59	21	342	28	7	4	1	1	Unusual DNS activity | Possible C2 check-ins | Unusual TCP retries | Unusual connection activity | Unusual traffic profile | Unusual connection activity | Unusual upload volume
+76688bcdc6fb10a2f7b4897e991d877984e02ff8	2017-06-16-1st-run-HookAds-Rig-EK-sends-Dreambot.pcap	4135	5	10	0	1	1	3	0	0	Unusual TLS activity
+6a00b49828c9239fcfb63900ebdce9525a50c747	2017-06-16-2nd-run-HookAds-Rig-EK-sends-Dreambot.pcap	4719	6	39	0	1	1	2	0	0	Unusual traffic profile
+76ff2d138f31c6d8d63edab133ecb29e92bd2ebd	2017-06-16-Boleto-malspam-link-from-PDF-attachment.pcap	62	3	2	0	0	0	1	0	0	
+1c6335ae66d6d9aaecff75bf433251edaa1b6a7b	2017-06-16-Boleto-malspam-link-from-email-full-infection.pcap	6080	26	14	1	12	6	7	1	0	Unusual TCP retries | Unusual TCP timing | Unusual connection activity | Unusual data transfer | Unusual TCP retries | Unusual TCP timing
+65a5a61a8c3eb2000fe7f73a7b4611fc7cc65a97	2017-06-19-HookAds-Rig-EK-sends-Dreambot.pcap	2824	3	5	0	2	2	1	0	0	Unusual connection activity | Unusual traffic profile
+c2fe054c7692a109d90df953fa90ee82c717fd39	2017-06-20-1st-run-HookAds-Rig-EK-sends-Dreambot-and-Chthonic.pcap	2043	4	17	0	1	1	3	0	0	Unusual data transfer
+97408e4ead604ffe1bdce97fd355fad4b485d76e	2017-06-20-2nd-run-HookAds-Rig-EK-sends-Dreambot.pcap	4254	5	9	0	1	1	2	0	0	Unusual TLS activity
+3e76ef5992f72fd74a2a54a1021e9cd1932fb644	2017-06-21-Hancitor-malspam-traffic.pcap	8603	22	19	1	5	3	6	1	1	Possible C2 check-ins | Unusual data transfer | Unusual connection activity
+4c4bebce606d10be39bb69f7b67215582a850570	2017-06-21-Rig-EK-sends-Bunitu.pcap	378	3	3	0	1	1	1	0	0	Unusual traffic profile
+438bd26b8c650077e92e5c4b8e3c78724de30e20	2017-06-22-Locky-malspam-traffic.pcap	1358	9	8	0	5	3	3	1	0	Unusual data transfer | Unusual data transfer | Unusual traffic profile
+5d9cf929739ca82dc59881fd0f43c37d1f055e74	2017-06-27-Hancitor-malspam-traffic.pcap	10623	37	26	1	13	5	7	3	1	Possible C2 check-ins | Unusual connection activity | Unusual data transfer | Unusual traffic profile | Unusual traffic profile
+f5ea0f3ed2a40d9a2b5dd60f7e5d1ab649ddb7f8	2017-06-28-Cerber-from-clippodoops.top-1-of-2-full-infection.pcap	2522	2	1	0	1	1	2	0	0	Unusual connection activity
+db639f08bf49689dda0614c31be926ff8f1ffc8f	2017-06-28-Cerber-from-clippodoops.top-2-of-2.pcap	257	1	1	0	0	0	1	0	0	
+843cb993bd9007256ec721f20febd8a3a0e9ded6	2017-06-28-Cerber-from-coolfamerl.top.pcap	338	1	1	0	0	0	1	0	0	
+6a2cc134e0445aaa0584642a125b501796783e61	2017-06-28-GlobeImposter-from-clippodoops.top.pcap	250	1	1	0	0	0	1	0	0	
+749ab875c8469f036f1d4dfdbbf9dc19d674f929	2017-06-28-Hancitor-malspam-traffic.pcap	12765	33	32	1	11	4	7	3	1	Possible C2 check-ins | Unusual connection activity | Unusual data transfer | Unusual connection activity
+6dc00dc016a0d299cf8247dad29bda3cd2916721	2017-06-28-UPS-themed-Kovter-malspam-traffic.pcap	6125	5	8	0	2	2	5	0	0	Possible scan activity | Unusual traffic profile
+2a327f5028420d437a44fe717a9973f2024a0b86	2017-06-29-Hancitor-malspam-traffic.pcap	10608	26	25	1	8	5	8	3	1	Possible C2 check-ins | Unusual data transfer | Unusual connection activity | Unusual traffic profile | Unusual traffic profile
+36256663f9768f2a763d4008165aeb6080da996a	2017-06-29-UPS-themed-Kovter-malspam-traffic.pcap	4883	13	14	0	4	3	5	1	0	Possible scan activity | Unusual connection activity | Unusual connection activity
+24f8b0bf2ae141f0270372bf4e561ee96f726057	2017-06-30-HookAds-Rig-EK-sends-Chthonic.pcap	3336	13	25	0	9	4	4	0	0	Unusual connection activity | Unusual TCP retries | Unusual connection activity | Unusual traffic profile
+6251cbd4d86c00ba08de0c3310667c6f759bc9f0	2017-07-03-Hancitor-malspam-traffic.pcap	7442	16	16	1	9	5	8	3	1	Possible C2 check-ins | Unusual connection activity | Unusual data transfer | Unusual connection activity | Unusual traffic profile
+2b60fa43119dfc9624004e60635b0c41ff2c38ff	2017-07-03-UPS-themed-Kovter-malspam-traffic.pcap	7819	8	10	1	3	3	4	0	0	Possible scan activity | Unusual binary HTTP transfer | Unusual binary HTTP transfer
+d57c8b24b4e70fa3f7cb947ec73de93aa57a3838	2017-07-05-Japanese-malspam-traffic.pcap	363	4	6	0	2	2	2	1	0	Unusual connection activity | Unusual traffic profile
+b38d3d33fb36e50abc5d99b91b3170ff98e5b5b1	2017-07-06-EITest-tech-support-scam-traffic.pcap	474	3	4	0	0	0	1	0	0	
+c8c294b43050e701e5895330c344cceae5693f19	2017-07-07-Brazil-Detran-malspam-traffic.pcap	3433	8	8	1	2	2	1	0	0	Unusual traffic profile | Unusual traffic profile
+7040247263de2986c057036bae49f506d799a024	2017-07-10-1st-run-HookAds-Rig-EK.pcap	5973	37	81	0	1	1	3	0	0	Unusual connection activity
+afce86cb6b93f574cce12b4d080b223e620d6109	2017-07-10-2nd-run-HookAds-Rig-EK.pcap	3243	4	10	0	1	1	2	0	0	Unusual connection activity
+2a309f0d5d87addcdd89f2de3a006e5b905febb0	2017-07-10-3rd-and-4th-run-HookAds-Rig-EK.pcap	2823	5	9	0	1	1	2	0	0	Unusual connection activity
+e248bba6143db79ec21a7d244670bc21fc62f524	2017-07-10-Kovter-Nemucod-malspam-traffic.pcap	12106	16	16	0	13	10	16	3	0	Possible scan activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual TCP retries | Unusual binary HTTP transfer
+d1e56eded6f6f6cdea34cb0fa292ef1ca8dd3407	2017-07-12-Brazil-boleto-malspam-traffic.pcap	9017	4	8	1	1	1	1	0	0	Unusual TLS activity
+59248b89d390b1be0ff3120b70b9d01f2c7f4b45	2017-07-13-Kovter-NemucodAES-malspam-traffic.pcap	17567	25	20	0	26	11	30	10	0	Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Possible scan activity | Unusual connection activity | Unusual TCP retries | Unusual TCP timing | Unusual binary HTTP transfer
+e12384ae33121c6823334342aae66c7bc844b0a8	2017-07-14-tech-support-scam-traffic.pcap	1006	5	18	1	1	1	1	0	0	Unusual TLS activity
+c1664177e6a33c49487906c7f9ca2cf2f6e60b5a	2017-07-17-1st-run-HookAds-Rig-EK-sends-Dreambot.pcap	380	2	3	0	0	0	1	0	0	
+03935bb7ed7c3d3bd590a3bc410cffbb6f1869ab	2017-07-17-2nd-run-HookAds-Rig-EK-sends-Dreambot-with-post-infection-traffic.pcap	8615	89	177	0	1	1	2	0	0	Unusual traffic profile
+27a10eea0a84b37288d33a3adb09c7366fc96b98	2017-07-17-3rd-run-HookAds-Rig-EK-sends-Dreambot.pcap	399	2	3	0	0	0	1	0	0	
+ff65aa6a6f21e4480b8f90f61d5cc75cc932f204	2017-07-17-4th-run-Seamless-Rig-EK-sends-Ramnit-with-post-infection-traffic.pcap	5265	26	67	1	11	6	7	3	0	Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual data transfer | Unusual connection activity
+e631ad920c8a47b7d8b888335c07c3b26fa58e72	2017-07-17-5th-run-Seamless-Rig-EK-sends-Ramnit-with-post-infection-traffic.pcap	2056	6	11	1	1	1	4	1	0	Unusual data transfer
+af324050923b16d77027b8668fa08cc2d45d994e	2017-07-17-6th-run-HookAds-Rig-EK-sends-Dreambot.pcap	595	2	4	0	1	1	2	0	0	Unusual connection activity
+7017681b8ef2de66398f5f8d49e8172674eb6c05	2017-07-18-1st-run-NemucodAES-malspam-traffic.pcap	7132	3	2	0	1	1	2	0	0	Unusual traffic profile
+09d8cbe5914a6fae3ef1534455f4ee14147b1d28	2017-07-18-2nd-run-NemucodAES-malspam-traffic.pcap	3982	3	2	0	0	0	2	0	0	
+af3386827537e94691ec6648d17959cef8a2e81b	2017-07-20-Hancitor-malspam-traffic.pcap	10621	35	30	1	18	6	8	3	1	Possible C2 check-ins | Unusual TCP retries | Unusual connection activity | Unusual data transfer | Unusual connection activity | Unusual traffic profile
+4055b3fb84efd2d0238a11471467165b03369323	2017-07-21-Boleto-malspam-infection-from-PDF-attachment.pcap	3913	21	11	1	9	5	8	1	0	Unusual traffic profile | Unusual TCP timing | Unusual IRC activity | Unusual connection activity | Unusual TCP timing
+76e0ba6b6b27742e91b48a5d861935fe3c28f6e7	2017-07-23-EITest-HoflerText-popup-sends-Mole-ransomware-1st-run.pcap	331	3	3	0	1	1	4	0	0	Unusual data transfer
+44d0019e9902ffecc263adf6a5a8f86e5b64261f	2017-07-23-EITest-HoflerText-popup-sends-Mole-ransomware-2nd-run.pcap	434	5	4	0	2	1	7	2	0	Unusual data transfer
+1464efe62f554beff65f4a63228a2f99c3cd5681	2017-07-23-EITest-tech-support-scam-traffic.pcap	149	3	4	0	0	0	1	0	0	
+efefff726542760f02d6981e0e4ed7a0e0f8b166	2017-07-24-Hancitor-malspam-traffic.pcap	6132	13	18	1	5	4	5	2	0	Unusual connection activity | Unusual data transfer | Unusual connection activity | Unusual upload volume
+3c59b188c0c506193cebd8602a98a29ea670ef5f	2017-07-24-Trickbot-malspam-traffic.pcap	1451	14	13	0	4	3	3	1	0	Unusual TCP retries | Unusual connection activity | Unusual connection activity
+afd5e0dc647b3d395026d9e3569f715843f72daa	2017-07-26-Emotet-malspam-traffic.pcap	591	5	3	0	3	2	4	0	0	Unusual connection activity | Unusual data transfer
+8d2ba6e49f4b965b45fcbe624b1d80f711b52624	2017-07-29-BTCware-from-cabeiriscout.faith.pcap	220	1	1	0	0	0	1	0	0	
+e96ec0499e03ea21cbb96eec9af7cccdaa50a2c6	2017-07-31-GlobeImposter-malspam-traffic.pcap	364	1	1	0	0	0	1	0	0	
+24d97527ec30247ca608214ff5e9e5806bce776f	2017-08-01-1st-run-HookAds-Rig-EK-sends-Dreambot.pcap	407	2	3	0	1	1	1	0	0	Unusual traffic profile
+15a8ff0f8af47a86ce9eadf7eb0621805a4f84a5	2017-08-01-2nd-run-HookAds-Rig-EK-sends-Drembot-with-post-infection-traffic.pcap	11917	107	191	0	1	1	2	0	0	Unusual TLS activity
+7a232ea82d92aa285dcc524797313dd9cdc6a768	2017-08-01-3rd-run-HookAds-Rig-EK-sends-Dreambot.pcap	448	2	3	0	1	1	1	0	0	Unusual traffic profile
+66563f8c70a674df9f4b3db5e53b35ce4d6dc779	2017-08-01-4th-run-HookAds-Rig-EK-sends-Dreambot.pcap	735	2	4	0	1	1	2	0	0	Unusual traffic profile
+38ef72d5f115acdf44f60ace106239061fe65fab	2017-08-01-5th-run-HookAds-Rig-EK-sends-Dreambot.pcap	771	2	4	0	1	1	2	0	0	Unusual traffic profile
+977d31758160fa6771c0af67e97069571c25829d	2017-08-02-GlobeImposter-malspam-traffic.pcap	381	3	5	0	0	0	2	0	0	
+100889a0b1fa002b16b58a1d78ce86943ac9dd8f	2017-08-02-Gryphon-ransomware-from-scenetavern.win.pcap	254	1	1	0	0	0	1	0	0	
+8abfdbeaaed1291436f367ce29806d008c77cc42	2017-08-02-Hancitor-malspam-traffic.pcap	1232	8	6	3	4	2	5	3	1	Possible C2 check-ins | Unusual data transfer
+70d2c24804ea5af76547b8d729bdacf3c37517f5	2017-08-02-Magnitude-EK-sends-Cerber-ransomware.pcap	984	3	9	1	1	1	4	0	0	Unusual connection activity
+989446eb38c6c740e87d96174729594d128e898c	2017-08-03-Hancitor-malspam-traffic.pcap	11375	30	23	1	15	8	7	3	1	Possible C2 check-ins | Unusual TCP retries | Unusual connection activity | Unusual data transfer | Unusual traffic profile | Unusual connection activity | Unusual traffic profile | Unusual upload volume
+e932c368f9b37f8f0805f4a61f321b2c8fe92416	2017-08-03-Magnitude-EK-sends-Cerber-ransomware-1st-run.pcap	2665	3	2	1	1	1	3	0	0	Unusual connection activity
+288730e9c6e6e9bbf7ce8ec6411053e37a6dae7f	2017-08-03-Magnitude-EK-sends-Cerber-ransomware-2nd-run.pcap	2796	3	2	1	1	1	3	0	0	Unusual connection activity
+987d7c8cda63d8ec398107b1356d8e1b9d1b4848	2017-08-03-Magnitude-EK-sends-Cerber-ransomware-3rd-run.pcap	2752	3	2	2	1	1	3	0	0	Unusual connection activity
+bd4fe893f2ab4fedd1ac6ab9516c4709c1a5c8a5	2017-08-04-Magnitude-EK-sends-Cerber-ransomware-1st-run.pcap	2767	2	2	1	1	1	3	0	0	Unusual connection activity
+c8b1761588813e44349e81c1293dd1bec3709a33	2017-08-04-Magnitude-EK-sends-Cerber-ransomware-2nd-run.pcap	2768	4	2	1	1	1	3	0	0	Unusual connection activity
+b3cc14be66b09f2ecaa721e34958e2486ef81978	2017-08-04-Magnitude-EK-sends-Cerber-ransomware-3rd-run.pcap	2732	2	3	1	1	1	3	0	0	Unusual connection activity
+a8739e548e86efe48ceb0b9a8bd035f8f06a873c	2017-08-08-GlobeImposter-malspam-traffic.pcap	473	5	6	0	0	0	2	0	0	
+37d205b3168142b633ebe3fdb2560bfc248e66a9	2017-08-08-contract-malspam-traffic.pcap	8307	10	15	1	3	3	3	0	1	Unusual data transfer | Unusual traffic profile | Possible C2 check-ins
+8b1530f4b1a385326ed61ec4177c7157d8268d4b	2017-08-09-Locky-malspam-traffic.pcap	611	3	3	0	1	1	4	1	0	Unusual data transfer
+7227993c8d339200f70d3850b50cc9672a6d736b	2017-08-10-Hancitor-malspam-traffic.pcap	9503	25	26	1	11	6	7	3	1	Possible C2 check-ins | Unusual TCP retries | Unusual connection activity | Unusual connection activity | Unusual data transfer | Unusual connection activity
+4f61cffac1dffcbec8a87c04bab66ce75c347a7b	2017-08-11-Trickbot-infection-from-carriereiter.com.pcap	1813	16	19	1	15	10	3	1	0	Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual connection activity | Unusual connection activity | Unusual DNS activity
+cf75394849d6473398edd6264ee03c17fa28ffce	2017-08-12-Trickbot-infection-from-carriereiserphotography.com.pcap	619	3	3	0	2	2	2	1	0	Unusual connection activity | Unusual TLS activity
+3edb1dc3a894eccb1b13d2629ac03dfb1bd6a621	2017-08-12-Trickbot-infection-from-carriereiter.com.exe.pcap	480	3	4	0	1	1	2	1	0	Unusual connection activity
+87701c23a3af2237d6d5df640886c595a8bba8ce	2017-08-12-Trickbot-infection-from-usdata.estoreseller.com.pcap	1199	7	8	0	0	0	2	1	0	
+508bd31492e409ceef129a4cf9ee09aaf9bc8805	2017-08-16-Blank-Slate-campaign-gets-Locky-from-playvilla.men.pcap	616	3	3	0	1	1	4	1	0	Unusual data transfer
+bddf0f374480c3780466ba9523e28f8482c9eb51	2017-08-19-Boleto-malspam-traffic.pcap	7365	8	9	1	2	2	1	0	0	Unusual traffic profile | Unusual traffic profile
+07667e701563fdb8a9e9c4b26884727fa49b25dd	2017-08-21-Hancitor-malspam-traffic.pcap	11027	24	24	1	10	5	6	3	1	Possible C2 check-ins | Unusual connection activity | Unusual data transfer | Unusual connection activity | Unusual upload volume
+16b41b01d0059a80c2fede925f768ae7cf4352f6	2017-08-21-Trickbot-malspam-traffic.pcap	1449	11	10	0	3	3	3	1	0	Unusual TCP retries | Unusual connection activity | Unusual traffic profile
+84394785d2a4f586354262fbad6f50a7d96dfa46	2017-08-25-Seamless-campaign-Rig-EK-sends-Ramnit.pcap	1106	6	7	1	0	0	2	1	0	
+e09ac28d536ecfdb2635ff21253494ff7b96fd48	2017-08-28-Boleto-malspam-traffic.pcap	3882	9	16	1	2	2	5	1	0	Unusual IRC activity | Unusual TCP timing
+5d7f20ddcdaa4d043f47a799952252912355b5b8	2017-08-28-Fobos-campaign-Rig-EK-sends-Bunitu.pcap	535	3	5	0	0	0	2	0	0	
+30ed6a592612e8916165ad05ccb50f45781b06f1	2017-08-29-traffic-analysis-pop-quiz.pcap	2275	6	21	0	3	3	1	0	0	Unusual data transfer | Unusual connection activity | Unusual traffic profile
+d5ccaf21dfacd514ed0de6fa2f29b61a94dbd6ff	2017-08-31-Hancitor-malspam-traffic-example.pcap	11773	35	31	1	18	7	7	3	1	Possible C2 check-ins | Unusual TCP retries | Unusual data transfer | Unusual connection activity | Unusual connection activity | Unusual upload volume | Unusual traffic profile
+6063a2cc281696214c4263ff02f6d84e27773012	2017-08-31-Trickbot-malspam-traffic-example.pcap	10906	33	17	0	5	4	5	3	0	Unusual TCP retries | Unusual connection activity | Unusual connection activity | Unusual traffic profile
+e959f25e386dfbc1ab7dcc9e7d26edaacd71a916	2017-09-01-EITest-HoeflerText-popup-from-backupcare.org.pcap	3412	5	3	1	3	3	6	0	0	Unusual data transfer | Unusual traffic profile | Unusual traffic profile
+3db42ede73f122bc1acf3363c74cb315f5cbb640	2017-09-01-EITest-HoeflerText-popup-from-canadoodles.com.pcap	830	2	2	0	0	0	0	0	0	
+c9b09c2aa5a7b050ce7fd7b02aa2670ea12f98b3	2017-09-01-EITest-HoeflerText-popup-from-one-hour.fr.pcap	2583	10	5	1	3	3	6	0	0	Unusual data transfer | Unusual data transfer | Unusual traffic profile
+d4e8a599af28a64640a4e0c36e5256fb450f9bfd	2017-09-01-EITest-tech-support-scam-after-backupcare.org.pcap	331	4	5	0	0	0	1	0	0	
+5ab03854036b2e3f56aedc0f968cc72e173faf65	2017-09-01-EITest-tech-support-scam-after-canadoodles.com.pcap	532	3	5	0	0	0	1	0	0	
+d2a7254e6782356e6fd01e8b8b23ac50165ec439	2017-09-01-EITest-tech-support-scam-after-one-hour.fr.pcap	260	3	4	0	0	0	1	0	0	
+76375834f120a19cbe7f8e0c5e630e5b3571f165	2017-09-04-Brazil-malspam-traffic.pcap	10123	5	4	1	0	0	1	0	0	
+c4ea404be3daaf7444990247dbbc891aeb115a32	2017-09-04-GlobeImposter-malspam-traffic-example.pcap	291	2	1	0	0	0	2	0	0	
+419452955ad183efc74a4a2500f1af22f2ac104e	2017-09-05-Brazil-malspam-Solicitacao-de-Orcamento-traffic-example.pcap	9209	4	3	1	0	0	1	0	0	
+a981fb22340326aec56762c8841e6cc0abf98be1	2017-09-05-Brazil-malspam-traffic-example.pcap	13694	7	12	1	0	0	2	0	0	
+d963e7a66e79570bbbcbd260e99121b5e250be6a	2017-09-05-Hancitor-malspam-traffic-example.pcap	11630	36	33	1	20	6	8	3	1	Possible C2 check-ins | Unusual TCP retries | Unusual data transfer | Unusual connection activity | Unusual traffic profile | Unusual upload volume
+12d03da1f33943784723b68fee57bb59e9392637	2017-09-05-Necurs-botnet-malspam-pushes-Locky-ransomware-example-1-of-3.pcap	574	2	1	0	1	1	1	0	0	Unusual connection activity
+dcdd310d42df2d23ec90fbdaac4500b8f80b9108	2017-09-05-Necurs-botnet-malspam-pushes-Locky-ransomware-example-2-of-3.pcap	1628	6	5	1	1	1	7	1	0	Unusual data transfer
+f806b0de6c9591823c930fc9eba53831b50f29c1	2017-09-05-Necurs-botnet-malspam-pushes-Locky-ransomware-example-3-of-3.pcap	2762	9	8	1	2	1	10	2	0	Unusual data transfer
+8565f1a16249980952bbca7bb19d1fc373ac0e6a	2017-09-05-Trickbot-malspam-traffic-example.pcap	1813	18	19	0	8	6	3	1	0	Unusual connection activity | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual connection activity | Unusual traffic profile
+477f6d33d8edf882e8e947d4138bdcd6b40fbf91	2017-09-06-Japanese-malspam-pushing-Ursnif-traffic.pcap	4137	6	7	1	1	1	2	0	0	Unusual connection activity
+1adadc410adabd32a25ed7983d35af33e5cb6c41	2017-09-07-EITest-HoeflerText-popup-pushes-NetSupport-Manager-RAT-traffic.pcap	6850	5	4	1	3	3	6	0	0	Unusual data transfer | Unusual traffic profile | Unusual traffic profile
+7f867361b91bba96a2edd36747ff167e6aa36d14	2017-09-07-EITest-fake-AV-tech-support-scam-traffic.pcap	433	4	5	0	0	0	1	0	0	
+0e4799915020d768b027012162687e95cbc33dd0	2017-09-07-Locky-malspam-traffic-example-1-of-2.pcap	818	7	7	1	1	1	7	1	0	Unusual data transfer
+5b14429462735d2c6cbdc75f33723d51eae793cf	2017-09-07-Locky-malspam-traffic-example-2-of-2.pcap	806	3	3	0	1	1	4	1	0	Unusual data transfer
+048ef2a81203edb7769fe59dbd6d3297bdff361d	2017-09-08-EITest-HoeflerText-popup-and-NetSupport-Manager-RAT-infection.pcap	5434	6	4	1	4	4	6	1	0	Unusual data transfer | Unusual data transfer | Unusual traffic profile | Unusual traffic profile
+d1ba1c15684dcedc6de63d0e0921268c46a423e1	2017-09-08-EITest-fake-AV-page-for-tech-support-scam.pcap	442	3	4	0	0	0	1	0	0	
+5fb8981719ec1335709c42e91668bf98e22af033	2017-09-08-Locky-malspam-traffic-1-of-2.pcap	746	4	5	1	1	1	6	1	0	Unusual data transfer
+9deb226608823d6e60bf42c1353043194a2cb460	2017-09-08-Locky-malspam-traffic-2-of-2.pcap	1300	5	6	1	2	1	7	1	0	Unusual data transfer
+3ec4ed6b3992a01b3947cf306102fa96dd06a182	2017-09-11-Blank-Slate-malspam-traffic.pcap	696	3	3	1	1	1	4	1	0	Unusual data transfer
+5504f04b4b88fc4ebcc53e96adad8e51de7c89f1	2017-09-14-traffic-from-1st-sample.pcap	10	0	0	0	0	0	1	0	0	
+fbe019af2940f3285911aac86ab042913a3fadac	2017-09-14-traffic-from-3rd-sample.pcap	79	1	1	0	0	0	1	0	0	
+20bcd7734909eb8065b896a784993c7d8325224f	2017-09-15-Locky-binary-from-ekolapsm.top.pcap	600	1	1	0	0	0	1	0	0	
+0b9e5a7bd91dab6e84fec4c7b728dc24966be6bc	2017-09-15-Locky-binary-from-longvanceramics.com.vn.pcap	623	2	1	0	1	1	1	0	0	Unusual connection activity
+f47f9fd0713df2801bc929ed58d4c2d83eac79fa	2017-09-15-Locky-binary-from-rockjonadd.top.pcap	662	1	1	0	0	0	1	0	0	
+ec43b733c2a64c8e1a5408d98377b063f5db94ff	2017-09-15-Locky-binary-from-tsivn.com.vn.pcap	726	2	1	0	1	1	1	0	0	Unusual connection activity
+ccceb2133a0eceb2f6f7b11fc10e657aa58d846c	2017-09-15-fake-Microsoft-update-traffic.pcap	45	1	1	0	0	0	2	0	0	
+ef332a1319d95f44284226997d52c8d2d604fdcd	2017-09-18-Emotet-malspam-traffic.pcap	779	6	5	0	2	1	4	1	0	Unusual connection activity
+f569aa07ea0f4ee24af1719822207100edb373ec	2017-09-18-Hancitor-malspam-traffic.pcap	10456	18	17	1	9	5	7	3	0	Unusual TCP retries | Unusual connection activity | Unusual data transfer | Unusual connection activity | Unusual traffic profile
+d2adaaa0c0c5fa27ec8feb57cf48cb15e975de56	2017-09-18-Necurs-Botnet-malspam-traffic-from-1st-wave.pcap	578	2	1	0	1	1	1	0	0	Unusual traffic profile
+94fc1b68f5baed93f452d8f1444fc804b4cb16f0	2017-09-18-Necurs-Botnet-malspam-traffic-from-2nd-wave.pcap	681	1	1	0	0	0	1	0	0	
+9ec4ad73cc5208eb7dbfda28d89d2eac3bbf82f2	2017-09-20-Loki-bot-malspam-traffic.pcap	475	5	2	0	4	3	6	1	0	Unusual connection activity | Unusual data transfer | Unusual connection activity
+c2899fff02adac777e67f182b588d3d40fa76de4	2017-09-20-traffic-for-CVE-2017-8759.pcap	810	3	4	1	2	2	3	0	0	Unusual data transfer | Unusual traffic profile
+f12d952407f070a096931e2f17f6acfb2909ed6d	2017-09-21-Hancitor-malspam-traffic-example.pcap	11038	29	28	1	15	7	8	3	1	Possible C2 check-ins | Unusual TCP retries | Unusual connection activity | Unusual data transfer | Unusual connection activity | Unusual traffic profile | Unusual upload volume
+cdf7ed3394633c0edf6860d69d1e0e1f3cd9acb7	2017-09-22-Boleto-malspam-traffic.pcap	1240	7	9	1	3	2	2	0	0	Unusual data transfer | Unusual traffic profile
+4150f507a37c40e8eb8e5ff6cae9de00a38482dc	2017-10-02-Hancitor-malspam-traffic-example.pcap	10906	32	29	1	14	6	7	3	1	Possible C2 check-ins | Unusual TCP retries | Unusual connection activity | Unusual data transfer | Unusual connection activity | Unusual upload volume
+0c3f7882a518eafe1a27087ab2ceca91ba044f48	2017-10-02-Necurs-botnet-malspam-pushes-Locky.pcap	637	2	1	0	1	1	1	0	0	Unusual traffic profile
+008060635060f482a024e51153db528398a93f8e	2017-10-02-malspam-pushing-Formbook-info-stealer.pcap	5906	20	25	1	24	17	18	8	10	Possible C2 check-ins | Possible C2 check-ins | Possible C2 check-ins | Possible C2 check-ins | Possible C2 check-ins | Possible C2 check-ins | Possible C2 check-ins | Possible C2 check-ins | Possible C2 check-ins | Possible C2 check-ins | Unusual connection activity | Unusual data transfer | Unusual traffic burst | Unusual connection activity | Unusual upload volume | Unusual upload volume | Unusual DNS activity
+59a31372d030f6fc5386c297ec7612eaa3c32690	2017-10-03-Brazil-malspam-traffic.pcap	2404	3	3	0	0	0	1	0	0	
+a0694c3433cd0ad57720bb755a428e511f2a7bc0	2017-10-03-Japanese-malspam-pushing-Ursnif.pcap	873	11	3	1	12	3	2	0	0	Unusual TCP retries | Unusual connection activity | Unusual connection activity
+465c291a9846abc5a574e46cad64ec9bed6f1b45	2017-10-04-EITest-HoeflerText-popup-sends-NetSupport-Manager-RAT.pcap	3625	5	5	1	3	3	5	1	0	Unusual data transfer | Unusual data transfer | Unusual traffic profile
+f9a56d5b7780d2142edba955f62275b4f3747344	2017-10-04-Locky-from-easyuopled.info.pcap	855	3	3	0	1	1	4	1	0	Unusual data transfer
+40decc62d9af4acb6378ae6fe6201e8fd9ecf5de	2017-10-04-Locky-from-indiawolfk.info.pcap	873	3	3	0	1	1	4	1	0	Unusual data transfer
+bf831efabafdd7915166f3066690d4724b8fee97	2017-10-04-Locky-from-tolopkedoper.info.pcap	863	3	3	0	1	1	4	1	0	Unusual data transfer
+96110285a3d99b6c4c6a2887719c9f347f7a91f3	2017-10-05-Hancitor-malspam-traffic.pcap	11612	35	29	1	17	6	7	3	1	Possible C2 check-ins | Unusual TCP retries | Unusual connection activity | Unusual data transfer | Unusual connection activity | Unusual upload volume
+c2585686eb577562628188631313b9495f86c3b5	2017-10-06-Boleto-malspam-traffic.pcap	7885	21	8	1	3	3	5	1	0	Unusual IRC activity | Unusual IRC activity | Unusual IRC activity
+bb7c654849a5f738db2d53189e4f11f2b1c88ac6	2017-10-09-TT-copy-malspam-traffic.pcap	3158	10	8	0	1	1	2	2	0	Unusual traffic profile
+b4873957366c0ba9694132f43dce1bfe34d1d8d2	2017-10-10-Emotet-malspam-traffic.pcap	12852	36	107	4	44	25	7	1	0	Possible scan activity | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual connection activity | Unusual TCP retries | Unusual connection activity | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP handshake payloads | Unusual traffic profile | Unusual service activity
+36bfed14702d250275f5e2941614bd32d90c0b03	2017-10-10-Loki-bot-malspam-traffic.pcap	662	3	2	0	1	1	3	0	0	Unusual data transfer
+a1f841508fcabe1f01225fdba557e09535c3c2e7	2017-10-11-Necurs-botnet-malspam-pushes-Locky.pcap	756	2	1	0	0	0	1	0	0	
+5720ecddc7bd44a4b113cc9d24be62e654a4fc55	2017-10-11-WhatsApp-malspam-1st-run.pcap	3803	3	3	0	0	0	4	0	0	
+75f6eb4ab6c3bc13b4698fb1d54d494cd3addf9b	2017-10-11-WhatsApp-malspam-2nd-run.pcap	3292	3	3	0	0	0	4	0	0	
+3e8f1dbcd73a00d25ce666f98e5d7870389c5394	2017-10-13-Blank-Slate-campaign-pushes-Sage-2.2-ransomware.pcap	69298	8	4	7699	5	2	3	0	0	Unusual connection activity | Unusual TCP retries
+e545a90529024b11b31d16da0cb75a895d359a05	2017-10-16-Hancitor-malspam-traffic.pcap	11870	49	42	1	29	6	8	5	1	Possible C2 check-ins | Unusual TCP retries | Unusual data transfer | Unusual connection activity | Unusual upload volume | Unusual traffic profile
+12849ed3825f5abfe5ec4be12db0963e9a04d9d5	2017-10-17-Terror-EK-example.pcap	402	2	5	0	1	1	3	0	0	Unusual DNS activity
+9a1657cf81be506e584e21e96fc9736daad25949	2017-10-17-post-infection-traffic-from-Terror-EK-payload.pcap	6161	34	35	1	11	5	5	1	1	Possible C2 check-ins | Unusual connection activity | Unusual connection activity | Unusual data transfer | Unusual traffic profile
+62ed1283cfa61d7ec18c9fcfbca436ea929b9d36	2017-10-18-Loki-Bot-traffic.pcap	404	15	2	1	9	3	4	1	0	Unusual connection activity | Unusual data transfer | Unusual connection activity
+40b63ab2536049d93d8c9cb16e5c5d32bed66b5d	2017-10-19-Necurs-Botnet-malspam-pushing-Locky.pcap	835	6	3	1	2	2	3	1	0	Unusual data transfer | Unusual traffic profile
+6428aecc89d8296fa939a95dada480c256f407ee	2017-10-23-Brazil-malspam-traffic-example.pcap	13170	10	14	1	2	2	1	0	0	Unusual traffic profile | Unusual traffic burst
+752443dc5656bd847ff6d5fd43f7b34a9b63ad30	2017-10-23-malspam-traffic.pcap	11554	8	17	1	11	8	8	2	0	Unusual connection activity | Unusual TCP retries | Unusual connection activity | Unusual binary HTTP transfer | Unusual connection activity | Unusual binary HTTP transfer | Unusual TCP timing | Unusual traffic profile
+f2403f444d6a2477b52d09dab547236e08114e74	2017-10-24-Necurs-botnet-DDE-doc-sends-Locky.pcap	932	4	3	1	2	2	3	1	0	Unusual data transfer | Unusual traffic profile
+06559edd9929178715794f1c90439f54db921e00	2017-10-24-banking-phish-traffic.pcap	148	3	4	0	0	0	1	0	0	
+72c74ea201c440b3ed5b9c4f72670a68bf03ec38	2017-10-26-EITest-HoeflerText-popup-sends-NetSupport-RAT.pcap	2960	5	5	1	2	2	3	0	0	Unusual data transfer | Unusual traffic profile
+3a22d730882c760e58ee2d08732177506ccb2ae5	2017-10-26-EITest-script-causes-fake-AV-page.pcap	72	3	4	0	0	0	1	0	0	
+32e776208b6609207c6d4e31a04acad45ecc38b0	2017-10-26-Hancitor-malspam-traffic.pcap	9190	84	31	6	51	8	9	6	2	Possible C2 check-ins | Possible C2 check-ins | Unusual connection activity | Unusual TLS activity | Unusual connection activity | Unusual DNS activity | Unusual data transfer | Unusual traffic profile
+037e773afa7858ec1de7f23bcbfc7c9fd7581b4f	2017-10-27-Remcos-RAT-traffic.pcap	47	2	2	0	0	0	1	1	0	
+bb8f3aa338906de2bae105de6544533c14f2853c	2017-10-30-Hancitor-malspam-traffic-example.pcap	824	7	5	1	5	3	5	3	0	Unusual connection activity | Unusual data transfer | Unusual connection activity
+23b76269e69d391b4a80fc4fd37a0e6e2356f6fb	2017-10-30-Necurs-Botnet-malspam-pushing-Locky.pcap	1010	4	3	1	1	1	3	1	0	Unusual data transfer
+6a7ec2f15b7e5e7162d67e7dad097d32cceb2ddf	2017-10-31-Hancitor-malspam-traffic-example.pcap	714	8	6	1	6	4	5	3	1	Possible C2 check-ins | Unusual connection activity | Unusual data transfer | Unusual connection activity
+36c7776613acc3d27f6efa5e125848b0be03a125	2017-10-31-Necurs-Botnet-malspam-pushing-Locky.pcap	927	4	3	1	1	1	3	1	0	Unusual data transfer
+f7a11398cd9e5dd73014a8cfa7bb1793dc4737d4	2017-11-01-Hancitor-malspam-traffic-example.pcap	717	8	7	1	7	3	4	3	1	Possible C2 check-ins | Unusual connection activity | Unusual data transfer
+ba5dfd4c2c6ca5f4caac04e686ea7513902ff28c	2017-11-01-Necurs-botnet-malspam-pushes-Locky.pcap	806	4	3	1	1	1	3	1	0	Unusual data transfer
+36507f459104adb18d4aa4ae600ca4283587aa88	2017-11-02-Neutrino-traffic.pcap	15086	56	168	2	36	25	17	6	1	Unusual connection activity | Unusual connection activity | Possible C2 check-ins | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual TCP retries | Possible scan activity | Unusual connection activity | Unusual TCP retries | Unusual TCP retries | Unusual connection activity | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP timing | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual binary HTTP transfer | Unusual service activity | Unusual upload volume
+a6905afb1626eaaae48044a5953058b5b495ec89	2017-11-02-Smoke-Loader-traffic.pcap	1775	10	18	1	3	3	2	0	0	Unusual data transfer | Unusual UDP timing | Unusual connection activity
+c518c5edbd08089d829849d7079754e203248bfd	2017-11-03-Brazil-malspam-pushes-Banload.pcap	10905	8	12	1	0	0	2	0	0	
+e18d90317b7918f84f3e6bc9783078cb61563367	2017-11-03-malspam-pushes-Nymaim.pcap	931	3	3	1	1	1	4	0	0	Unusual data transfer
+bdef238ba7944fd891a24f458b1f5687747cfad5	2017-11-06-Hancitor-malspam-traffic.pcap	1202	15	9	1	6	4	5	4	0	Unusual connection activity | Unusual data transfer | Unusual traffic profile | Unusual connection activity
+2a6313c341e7e96cb5a22d0791c02a59a6cbb3c8	2017-11-08-Hancitor-malspam-traffic.pcap	1841	19	13	1	10	5	5	4	1	Possible C2 check-ins | Unusual connection activity | Unusual traffic profile | Unusual data transfer | Unusual connection activity
+d0f4caedff28eca90a8004d23a0ee2f79c9c1359	2017-11-09-Necurs-Botnet-malspam-pushes-Locky-1-of-2.pcap	565	2	1	0	1	1	1	0	0	Unusual traffic profile
+bf0667a1383858fcfede401a11a3a47383c4622f	2017-11-09-Necurs-Botnet-malspam-pushes-Locky-2-of-2.pcap	746	2	1	0	1	1	1	0	0	Unusual traffic profile
+e7122285712826e62ab3b26855faca1319875d8f	2017-11-12-Mercury-Text-pop-sends-coinminer.pcap	2617	10	7	0	1	1	4	0	0	Unusual traffic profile
+954613f327bb7a59172159a34b15dbd52e979aa8	2017-11-15-Brazil-malspam-pushes-Banload.pcap	10524	7	8	1	2	1	2	0	0	Unusual traffic profile
+1cff1af22f1a3606be74b93c3af6e3dbbda46917	2017-11-16-Loki-bot-malspam-traffic.pcap	738	4	3	1	3	2	4	1	0	Unusual data transfer | Unusual connection activity
+868f95865ff543814267d9837988b9c498716b7e	2017-11-17-KaiXin-EK-traffic.pcap	575	2	3	0	1	1	1	0	0	Unusual traffic profile
+31aac8d6bad28882a6e1573d002473856548e374	2017-11-18-malspam-pushing-Smoke-Loader.pcap	2898	10	11	1	3	2	3	0	0	Unusual connection activity | Unusual data transfer
+a501fcd50544a2627cbd575a7ac742b0230eb181	2017-11-21-Hancitor-malspam-traffic.pcap	2606	14	16	1	8	6	5	3	1	Unusual connection activity | Unusual TLS activity | Unusual TCP timing | Unusual data transfer | Unusual upload volume | Possible C2 check-ins
+19eb2b29b66137aac55fcb84a4d1895030caf87e	2017-11-21-Zeus-Panda-Banker-malspam-traffic.pcap	1426	7	10	1	3	2	1	0	0	Unusual traffic profile | Unusual TLS activity
+784a96bce3b77ab1ff3e13ca945adc77ec095ea5	2017-11-22-Netflix-phishing-traffic.pcap	1059	2	12	0	1	1	1	0	0	Unusual TLS activity
+329c3f64ac4a9f60bb975674e870e4f5d8eb3dcf	2017-11-23-Necurs-Botnet-malspam-pushes-Scarab-ransomware.pcap	273	2	1	0	1	1	1	0	0	Unusual traffic profile
+5c4dd257c08f3562c0b505eabc995288fc2ceaab	2017-11-27-Hancitor-malspam-traffic.pcap	2856	20	17	2	13	6	7	4	1	Possible C2 check-ins | Unusual connection activity | Unusual TLS activity | Unusual data transfer | Unusual TCP timing | Unusual upload volume
+e50ece2b33d5af15824fc3f23da072b13d4a328f	2017-11-27-fake-font-update-for-chrome.pcap	5539	8	9	1	1	1	1	0	0	Unusual traffic profile
+8ac3c8a004adb85dcfeeb1c9a3562ce40c0212f6	2017-11-27-fake-font-update-for-firefox.pcap	2981	6	9	1	3	1	1	0	0	Unusual traffic profile
+0ae6e7b8234e6b624b26ddadb84d55a0e59c48cc	2017-11-28-fake-Netflix-login-page-traffic-1st-run.pcap	978	2	12	0	1	1	1	0	0	Unusual TLS activity
+07e2095c2db9019c204921c50128dc0c23ab8053	2017-11-28-payment-slip-malspam-traffic.pcap	4858	13	16	1	4	4	1	0	0	Unusual service activity | Unusual service activity | Unusual UDP timing | Unusual connection activity
+52e891efa2d9bc2d873b045291c2186535a480bc	2017-11-29-Emotet-malspam-1st-run.pcap	1159	5	7	0	1	1	6	2	0	Unusual data transfer
+203d305e756c39455b6615f2a8ebbcda083bbf75	2017-11-29-Emotet-malspam-2nd-run.pcap	552	3	4	0	1	1	3	1	0	Unusual data transfer
+a1cfcf7b2143cbbf0d36796422900a4c0282e2d4	2017-12-01-EITest-campaign-fake-av-traffic.pcap	316	4	4	1	1	1	1	0	0	Unusual connection activity
+2a68e896da0f1eeee071a66e9d3cc30068fd3dba	2017-12-01-target-phishing-web-page-traffic.pcap	19	1	0	0	1	1	1	0	0	Unusual traffic profile
+1cd4f4a1cf9fee320eed183a50d05ec47da04fbf	2017-12-04-Dridex-malspam-traffic.pcap	859	17	12	0	2	1	10	1	0	Unusual traffic profile
+33f7647139b608ea9f6ea750da363183419f8d4c	2017-12-04-Necurs-Botnet-malspam-pushes-GlobeImposter-traffic.pcap	377	4	7	1	0	0	2	0	0	
+9d4243484bc5c8543a83eb88571718aa17f03b3a	2017-12-05-Hancitor-malspam-traffic.pcap	886	8	8	1	4	3	3	2	0	Unusual connection activity | Unusual data transfer | Unusual connection activity
+9ed946cc3e0569a2928e054879e4a44115c8dd2e	2017-12-05-Necurs-Botnet-malspam-pushes-GlobeImposter-traffic.pcap	349	3	6	0	0	0	2	0	0	
+0612f54f08cb21fff1faf9f463ebfe86d2ac1781	2017-12-06-Hancitor-malspam-traffic.pcap	2709	14	10	1	9	5	5	2	1	Possible C2 check-ins | Unusual connection activity | Unusual TLS activity | Unusual data transfer | Unusual TLS activity
+61d583e379711d0052886f6d327e0dd5df4690c5	2017-12-06-Necurs-Botnet-malspam-pushes-GlobeImposter-ransomware.pcap	433	4	7	1	0	0	2	0	0	
+13244cae905d6e9ed4b05db50b7a2a4399a94cba	2017-12-06-fake-HoeflerText-font-pushes-NetSupport-Manager-RAT.pcap	4381	15	7	1	5	3	5	0	0	Unusual data transfer | Unusual data transfer | Unusual traffic profile
+3908537c6b62959d84a89fd9785061abb8ea6790	2017-12-06-malspam-pushing-Nymain-1-of-2.pcap	1758	4	3	1	1	1	4	0	0	Unusual data transfer
+5bab5e2d3c7c3cb94934e09f7b1e777a209e45e3	2017-12-06-malspam-pushing-Nymain-2-of-2.pcap	2084	6	4	2	1	1	4	0	0	Unusual data transfer
+21c116f3aa9939f7402e39e155f23e82355c7c29	2017-12-07-Necurs-Botnet-malspam-pushes-Trickbot.pcap	1644	8	12	0	6	5	2	1	0	Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual TCP retries | Unusual connection activity
+25b661e5ef7f733cd17dee9066aa78ba7a89e5b8	2017-12-08-Fobos-campaign-Rig-EK-sends-Bunitu.pcap	350	4	4	1	1	1	1	0	0	Unusual traffic profile
+e0a1a2870c5854d9283befc70886140ae725fa26	2017-12-08-Necurs-Botnet-malspam-pushes-Trickbot.pcap	1525	15	11	0	5	1	3	1	0	Unusual connection activity
+09a573b1fc20dc52369cca95ea57bb59f354c237	2017-12-11-Hancitor-malspam-traffic.pcap	5078	48	23	1	26	6	4	4	1	Possible C2 check-ins | Unusual connection activity | Unusual connection activity | Unusual TLS activity | Unusual data transfer | Unusual traffic profile
+69b2d3fc418d9f47cb3da27a504fcaaca26668f4	2017-12-11-Necurs-Botnet-malspam-pushes-Trickbot.pcap	504	6	1	0	5	2	2	0	0	Unusual connection activity | Unusual traffic profile
+aa9d2b2d354848cc5398dcd2ae92647ee82649b5	2017-12-11-fake-NF-e-malspam-traffic.pcap	8685	10	10	1	0	0	0	0	0	
+75ef22f8316d103b6dfe79ec91e4b5b146f3c2a7	2017-12-12-EITest-campaign-Fake-AV-page-traffic.pcap	426	3	3	0	0	0	1	0	0	
+86975c1d109eaf7a775c9f348763d91628078618	2017-12-12-EITest-campaign-HoeflerText-popup-traffic.pcap	3670	5	6	1	1	1	3	0	0	Unusual data transfer
+4d369904536e74748c19d9f1314a1d0ea395e3ec	2017-12-12-Necurs-Botnet-malspam-pushes-Trickbot.pcap	1970	10	7	0	2	1	3	1	0	Unusual traffic profile
+ff89d5d0045ccbfc070953b7ebd1a03b7866cf5b	2017-12-12-Ngay-campaign-Rig-EK-1st-run-Rig-EK-only.pcap	206	2	3	0	1	1	1	0	0	Unusual traffic profile
+5e183ab913abee7f4eb4e2149667046307c68b41	2017-12-12-Ngay-campaign-Rig-EK-2nd-run-with-post-infection-traffic.pcap	1334	8	6	1	4	3	5	1	1	Possible C2 check-ins | Unusual traffic profile | Unusual DNS activity
+32c5f8dcff7d86eca5056c512d8b0f10c747bfe3	2017-12-13-Hancitor-malspam-traffic.pcap	1550	19	12	1	14	7	7	5	2	Possible C2 check-ins | Unusual TLS activity | Unusual TCP timing | Unusual data transfer | Unusual UDP timing | Possible C2 check-ins | Unusual upload volume
+51c06de20c02cfa8f3efd45000e4fdb4463a8d52	2017-12-13-Necurs-Botnet-malspam-pushes-GlobeImposter.pcap	245	3	6	0	1	1	2	0	0	Unusual traffic profile
+528b14eb1c2d9696d3acc12cfe427cec9a6541ac	2017-12-13-malspam-using-CVE-2017-11882-traffic.pcap	1433	3	3	0	1	1	2	0	0	Unusual data transfer
+a93d51707c10063f84eb17b0aa87c98f567d0f76	2017-12-14-Ngay-campaign-Rig-EK-traffic.pcap	1164	7	6	1	5	3	8	1	1	Possible C2 check-ins | Unusual traffic profile | Unusual DNS activity
+6c15ab9fd0a0dee7280fbef48c38e6fca318e230	2017-12-18-Hancitor-malspam-traffic.pcap	2895	44	21	2	32	8	8	6	0	Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual TLS activity | Unusual connection activity | Unusual DNS activity | Unusual data transfer | Unusual traffic profile
+7274413847a5fdf3f8559cbb7fb7587e6c74d086	2017-12-19-EITest-campaign-HoeflerText-popup-sends-NetSupport-Manager-RAT.pcap	3790	6	5	1	3	3	4	0	0	Unusual data transfer | Unusual data transfer | Unusual traffic profile
+6e2236f0114027fea4ceb4fddc104fecd84b7740	2017-12-19-EITest-campaign-fake-AV-page-for-tech-support-scam.pcap	324	3	2	0	0	0	1	0	0	
+fa269841381dd732c746f9c187a463a8f1c674df	2017-12-19-Hancitor-malspam-traffic.pcap	6055	57	23	1	30	6	4	4	1	Possible C2 check-ins | Unusual connection activity | Unusual connection activity | Unusual TLS activity | Unusual data transfer | Unusual traffic profile
+57f44aebc57bd80b54104ca3c6ad373541811b40	2017-12-19-Necurs-Botnet-malspam-traffic.pcap	368	3	6	0	0	0	2	0	0	
+0ef1b1490decf3d97dea4fd5c1de1d344af54e9a	2017-12-20-Hancitor-malspam-traffic.pcap	1092	15	11	1	7	4	5	3	1	Possible C2 check-ins | Unusual connection activity | Unusual data transfer | Unusual connection activity
+bfea296dac353f9a227026c8d1f94889a5130b9d	2017-12-21-Hancitor-malspam-traffic.pcap	1242	14	11	1	7	4	5	4	1	Possible C2 check-ins | Unusual connection activity | Unusual data transfer | Unusual connection activity
+d255899e15ce5cf08d1bf99ce9291e5e795642df	2017-12-21-Necurs-Botnet-malspam-traffic-1st-run.pcap	283	3	4	0	0	0	2	0	0	
+e4ecf9a93080169016d3f646b13c3e4021684fa9	2017-12-21-Necurs-Botnet-malspam-traffic-2nd-run.pcap	277	3	6	0	0	0	2	0	0	
+7b7ab2b83abc0d6b354d54f4f99b5929ce37f94b	2017-12-22-malspam-pushing-RemcosRAT.pcap	1282	10	5	0	1	1	1	1	0	Unusual traffic profile
+20fc3d30c187a26f45e97fefec9fc168c13ad621	2017-12-26-EITest-HoelflerText-popup-sends-NetSupport-Manager-RAT.pcap	3331	6	5	1	3	3	4	1	0	Unusual data transfer | Unusual data transfer | Unusual traffic profile
+ab9c40a889e36c77cdad2a9f727e3045d388a67d	2017-12-26-EITest-script-leads-to-fake-AV-page-for-tech-support-scam.pcap	344	4	3	1	0	0	1	0	0	
+a59e2e1ff9d98b01ee98fecef7a5530c97fd0de9	2017-12-26-Necurs-Botnet-malspam-traffic.pcap	328	3	4	0	0	0	2	0	0	
+5b94a5eacc2d2d432b833fa103cca8325f97e677	2017-12-27-Emotet-malspam-traffic.pcap	3158	18	15	1	6	4	7	2	0	Unusual traffic profile | Unusual data transfer | Unusual connection activity | Unusual TLS activity
+23fa66dc00c7598e309cb5ecc800745a85988193	2017-12-27-Necurs-Botnet-malspam-traffic.pcap	231	3	6	0	0	0	2	0	0	
+dca3d3d9876a76632b081ea2a9f7492b6f4cf9e5	2017-12-28-Necurs-Botnet-malspam-traffic.pcap	425	3	6	1	0	0	2	0	0	
+0ed07fb923d56f25aca37e72e4d784b503481bf2	2017-12-28-Seamless-campaign-Rig-EK-sends-Ramnit.pcap	2371	9	22	1	7	7	5	3	0	Unusual connection activity | Unusual connection activity | Unusual DNS activity | Unusual connection activity | Unusual TCP retries | Unusual traffic burst | Unusual traffic profile
+a29db72b452bddd94344fcc8d2700374b91e579b	2017-12-29-Necurs-Botnet-malspam-traffic.pcap	308	3	6	0	0	0	2	0	0	
+38dc22a130f13e63e9b5116ac35a92901ca2d14d	2017-12-29-traffic-from-malspam-pushing-Dreambot.pcap	26427	168	303	2	7	6	2	0	0	Unusual connection activity | Unusual traffic profile | Unusual traffic profile | Unusual traffic profile | Unusual traffic profile | Unusual traffic profile
+5c14cb54866755d445ff0d7ce3e5c117eb8bb882	2018-01-02-fake-Flash-player-installs-coinminer-malware.pcap	950	6	7	1	2	2	3	0	0	Unusual connection activity | Unusual traffic profile
+76ac09321e3beb860a6306f80b0950889e423846	2018-01-02-whatsapp-malspam-traffic.pcap	17333	5	6	1	1	1	2	0	0	Unusual traffic profile
+2b0394508db66628b09dd245ec799c84fa1752e0	2018-01-03-malspam-infection-traffic.pcap	665	7	2	0	4	2	3	1	0	Unusual connection activity | Unusual connection activity
+0d9ff38f2b75135b159d10572c42b82061f6a2a5	2018-01-04-Formbook-infection-traffic.pcap	2777	18	26	5	14	12	2	1	0	Unusual data transfer | Unusual data transfer | Unusual data transfer | Unusual data transfer | Unusual data transfer | Unusual data transfer | Unusual data transfer | Unusual data transfer | Unusual data transfer | Unusual data transfer | Unusual connection activity | Unusual traffic profile
+b039c28085465608b9f46ebf288a4f4bad9acf6c	2018-01-04-PCRat-gh0st-traffic.pcap	62	0	3	0	0	0	1	0	0	
+e4b1fa1374f2ae2db4140fac4cc37e2da3781a22	2018-01-05-fake-AV-page-after-viewing-metafor.fr.pcap	322	3	2	1	0	0	1	0	0	
+b5e29a24b1907e32fa71656730d1c3e622862f5a	2018-01-05-fake-AV-page-after-viewing-mrs-inkjet.com.pcap	205	3	2	1	0	0	1	0	0	
+582d53b8e17637031cd5721de54e4ef655bdff09	2018-01-05-fake-AV-page-after-viewing-sunrisegolf.club.pcap	346	3	2	1	0	0	1	0	0	
+d57c174d09dfda5ed9ec5e63d13efa63f7f1b507	2018-01-05-fake-AV-site-after-viewing-galina-eg.com.pcap	116	3	2	1	0	0	1	0	0	
+ad934de953892371b4388c70a8447e806069b3cb	2018-01-06-fake-AV-page-after-viewing-breathtest.com.au.pcap	338	4	4	1	0	0	1	0	0	
+694874253f16e14a65c588b4e238dd615b7b9299	2018-01-06-fake-AV-page-after-viewing-mitchandgina.com.pcap	90	3	2	1	0	0	1	0	0	
+5d2870605607264b6704993be48607bbf916f100	2018-01-06-fake-AV-page-after-viewing-prelatureofayaviri.org.pcap	108	3	2	1	0	0	1	0	0	
+e47a575a312a9c8bdcf1362c9259b65e8a26e65d	2018-01-08-Loki-Bot-traffic.pcap	105	3	2	1	3	2	3	0	0	Unusual data transfer | Unusual UDP timing
+9a360280799405d26b1f4c19598700d9c4bee8d0	2018-01-08-fake-AV-page-after-viewing-proactivo.com.pe.pcap	834	3	5	0	2	2	1	0	0	Unusual connection activity | Unusual connection activity
+270723d0bfccf4dbf82095ef26014f210aa64658	2018-01-09-Emotet-and-Zeus-Panda-Banker-traffic.pcap	5909	65	30	1	23	5	9	4	0	Unusual TLS activity | Unusual connection activity | Unusual TCP retries | Unusual traffic profile | Unusual data transfer
+2b599539bd745a83dc6eceeaa8b59542d15793ae	2018-01-09-Java-based-RAT-malspam-traffic.pcap	793	3	5	0	2	2	3	0	0	Unusual TCP retries | Unusual connection activity
+776252a8bccca9e1a42fb3330264e9d2466716dd	2018-01-09-Seamless-campaign-Rig-EK-sends-Ramnit.pcap	14287	57	143	1	20	7	4	3	0	Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual connection activity | Unusual traffic profile | Unusual connection activity | Unusual traffic profile
+1dad2be3fb7681f1753b42751d46678d8b0408b2	2018-01-10-Hancitor-malspam-traffic-with-Zeus-Panda-Banker.pcap	5391	44	20	1	24	5	4	4	1	Possible C2 check-ins | Unusual connection activity | Unusual connection activity | Unusual traffic profile | Unusual data transfer
+7a2a450d097a199e82f6cd81be3789c7d9f0efb5	2018-01-11-Rig-EK-sends-Smoke-Loader-and-Monero-coin-miner.pcap	4028	12	24	1	4	3	10	0	0	Unusual connection activity | Unusual data transfer | Unusual traffic profile
+8be7f8f39796495107fafccf092bc3aa8d77bd63	Traffic-for-2017-08-15-ISC-diary-on-Trickbot-malspam.pcap	3097	21	25	1	5	4	6	2	0	Unusual TCP retries | Unusual TCP retries | Unusual connection activity | Unusual traffic profile

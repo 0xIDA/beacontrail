@@ -1,0 +1,3 @@
+# Documentation addresses and reserved name from --demo
+198.51.100.7
+status.test

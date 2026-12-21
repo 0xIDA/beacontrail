@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# The final TSV field can be empty.
+*.tsv whitespace=-blank-at-eol

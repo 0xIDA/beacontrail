@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>BeaconTrail · Capture review</title>
+<style>
+  :root { color-scheme:dark; --line:#2a3844; --muted:#9eafc3; --mint:#62e2c5; --blue:#8ac5ff; --amber:#ffcf78; --red:#ff978b; background:#090d12; color:#e1e9f3; font:14px/1.55 ui-monospace,Menlo,monospace }
+  * { box-sizing:border-box }
+  body { margin:0 }
+  main { width:min(1110px,94%); margin:auto; padding:28px 0 56px; overflow-wrap:anywhere }
+  header, nav, summary, .scale { display:flex; align-items:center; gap:18px; flex-wrap:wrap }
+  header { justify-content:space-between; border-bottom:1px solid var(--line); padding-bottom:14px }
+  h1 { margin:0; font-size:19px; letter-spacing:.04em }
+  header span, nav b, .scale { color:var(--mint) }
+  header small, .tag, th, footer { font-size:12px; color:var(--muted) }
+  header small, .tag, th { text-transform:uppercase; letter-spacing:.07em }
+  pre, code { white-space:pre-wrap; font:inherit }
+  pre, footer, .note, time, dt { color:var(--muted) }
+  nav { gap:24px; margin:24px 0 }
+  a { color:inherit; text-underline-offset:5px; text-decoration-color:#4c6575 }
+  a:hover, summary:hover, code { color:var(--blue) }
+  :focus-visible { outline:2px solid var(--mint); outline-offset:3px }
+  h2 { font-size:17px; margin:28px 0 10px; scroll-margin-top:12px }
+  details { border-top:1px solid var(--line) }
+  details[open] { background:#101820; border-left:3px solid var(--amber) }
+  details.priority[open] { border-left-color:var(--red) }
+  summary { padding:15px 12px; cursor:pointer; gap:10px; list-style:none }
+  summary::-webkit-details-marker { display:none }
+  summary::before { content:"+"; color:var(--muted) }
+  [open] > summary::before { content:"−" }
+  summary strong { font-size:15px }
+  .tag { min-width:76px; color:var(--amber) }
+  .priority .tag { color:var(--red) }
+  time { margin-left:auto }
+  article { padding:0 22px 18px }
+  article > b, code { color:var(--blue) }
+  dl { display:grid; grid-template-columns:auto 1fr; gap:3px 18px; margin-bottom:8px }
+  dd { margin:0 }
+  .scale { gap:12px; font-size:12px }
+  .track { position:relative; flex:1; height:2px; background:#405567 }
+  .track i { position:absolute; width:9px; height:9px; border-radius:50%; background:currentColor; transform:translate(-50%,-40%) }
+  .scroll { overflow:auto; max-height:34rem; margin:8px 0 14px }
+  table { border-collapse:collapse; width:100%; text-align:left; font-size:13px; min-width:730px }
+  th, td { padding:8px 12px 8px 0; border-bottom:1px solid var(--line); vertical-align:top }
+  th { position:sticky; top:0; background:#101820; white-space:nowrap }
+  td { overflow-wrap:normal }
+  td:last-child { overflow-wrap:anywhere }
+  td:first-child { color:var(--blue) }
+  tr:hover { background:#162631 }
+  code { user-select:all }
+  footer { border-top:1px solid var(--line); padding-top:14px; margin-top:26px }
+  @media(max-width:650px) {
+    main { width:92%; padding-top:16px }
+    header, nav, summary { gap:8px 14px }
+    header small, pre, time, nav { font-size:12px }
+    summary strong { order:1; flex-basis:100% }
+    article { padding:0 12px 12px }
+    dl { display:block }
+    dt { margin-top:8px }
+    .scroll { scrollbar-width:thin }
+    .events table { min-width:0 }
+    .events thead { position:absolute; clip-path:inset(100%); width:1px; height:1px; overflow:hidden }
+    .events tr { display:flex; flex-wrap:wrap; gap:3px 10px; border-top:1px solid var(--line); padding:10px 0 }
+    .events td { border:0; padding:0; overflow-wrap:anywhere }
+    .events td:first-child::before { content:"#" }
+    .events td:nth-child(2)::after { content:" s"; color:var(--muted) }
+    .events td:nth-child(4),
+    .events td:last-child,
+    article td:nth-child(3) { flex-basis:100% }
+    article td:nth-child(4)::before { content:"→ " }
+    .events td:last-child { color:var(--mint) }
+  }
+</style>
+<main>
+<header><h1><span>▂▅█▃</span> BEACONTRAIL</h1><small>Capture review &nbsp; <span>● Offline</span></small></header>

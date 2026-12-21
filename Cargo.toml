@@ -1,0 +1,16 @@
+[package]
+name = "beacontrail"
+version = "0.2.0"
+edition = "2024"
+description = "Offline PCAP triage in the terminal"
+
+[dependencies]
+etherparse = "0.21"
+pcap-parser = "0.17"
+ratatui = { version = "0.30", default-features = false, features = ["crossterm"] }
+httparse = "1"
+dns-parser = "0.8"
+tls-parser = "0.12"
+serde_json = "1"
+flate2 = "1"
+data-encoding = "2"

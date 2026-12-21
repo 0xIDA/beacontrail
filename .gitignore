@@ -1,0 +1,16 @@
+/target/
+*.pcap
+*.pcapng
+*.html
+.DS_Store
+!src/report.html
+/reports/
+/watchlist.txt
+*.btmodel
+!models/ctu-normal.btmodel
+*.cap
+*.pcap.gz
+*.pcapng.gz
+*.zip
+.env
+.env.*
